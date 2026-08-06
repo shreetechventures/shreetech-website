@@ -1,9 +1,15 @@
 export const announcement = {
   enabled: true,
 
-  text: "🚀 Free Business Growth Consultation for Growing Businesses.",
+  badge: "NEW",
 
-  cta: "Book Now",
+  title: "Free Business Growth Consultation",
 
-  href: "/contact",
+  description:
+    "Helping businesses across Maharashtra grow with software, AI, automation and digital marketing.",
+
+  button: {
+    text: "Book Now",
+    href: "/contact",
+  },
 };

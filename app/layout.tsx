@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Manrope } from "next/font/google";
+import AnnouncementBar from "@/components/layout/AnnouncementBar";
+
 import "./globals.css";
 
 const inter = Inter({
@@ -18,6 +20,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({
+  
   children,
 }: Readonly<{
   children: React.ReactNode;
@@ -25,6 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} ${manrope.variable}`}>
+          <AnnouncementBar />
         {children}
       </body>
     </html>
