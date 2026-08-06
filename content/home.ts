@@ -1,16 +1,59 @@
+// export const heroContent = {
+//   eyebrow: "FROM IDEA TO IMPACT",
+
+//   title: "Technology That Moves Your Business Forward.",
+
+//   description:
+//     "From modern websites and custom software to AI, automation, and digital marketing, we build technology that helps businesses grow faster, work smarter, and create lasting impact.",
+
+//   reassurance:
+//     "Every business is different. Let's build a solution around yours.",
+
+//   primaryCTA: {
+//     label: "Let's Discuss Your Goals",
+//     href: "/contact",
+//   },
+
+//   secondaryCTA: {
+//     label: "Schedule a Free Consultation",
+//     href: "/contact",
+//   },
+
+//   trust: [
+//     "Software Development",
+//     "AI & Automation",
+//     "Digital Marketing",
+//     "Long-Term Technology Partner",
+//   ],
+// };
 export const heroContent = {
-  eyebrow: "TECHNOLOGY PARTNER FOR GROWING BUSINESSES",
+  eyebrow: "FOR BUSINESSES THAT WANT TO GROW",
 
-  title:
-    "Your Business Has Goals. We Build the Technology to Achieve Them.",
-
-  signature:
-    "Building Technology. Growing Businesses.",
+  title: "Technology That\nMoves Your\nBusiness Forward.",
 
   description:
-    "Technology should help your business move faster, work smarter, and create new opportunities. We build websites, software, AI solutions, and digital experiences designed around your business goals.",
+    "We partner with growing businesses to build software, AI, automation, websites, and digital experiences that solve real problems, improve efficiency, and create long-term growth.",
 
-  primaryCTA: "Let's Discuss Your Goals",
+  reassurance:
+    "Every business is unique. Let's build technology around yours.",
 
-  secondaryCTA: "Explore Solutions",
+  primaryCTA: {
+    label: "Let's Discuss Your Goals",
+    href: "/contact",
+  },
+
+  secondaryCTA: {
+    label: "Explore Our Solutions",
+    href: "/solutions",
+  },
+
+  trust: [
+    "Custom Software",
+    "AI & Automation",
+    "Digital Growth",
+    "Long-Term Partnership",
+  ],
+
+  location:
+    "Proudly helping businesses across Maharashtra embrace technology.",
 };
