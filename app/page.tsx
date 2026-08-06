@@ -3,6 +3,7 @@ import BusinessGoals from "@/components/business-goals";
 import WhyShreeTech from "@/components/why-shree-tech";
 import Solutions from "@/components/solutions";
 import Products from "@/components/products";
+import SuccessStories from "@/components/success-stories";
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <Solutions />
       <Products />
 
+      <SuccessStories />
 
     </>
   );
