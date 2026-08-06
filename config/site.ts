@@ -1,8 +1,13 @@
 export const siteConfig = {
   name: "Shree Tech Pvt. Ltd.",
-  tagline: "Building Technology. Growing Businesses.",
+
+  shortName: "Shree Tech",
+
+  tagline: "Helping Businesses Grow with Smart Technology Solutions.",
+
   description:
-    "Technology Partner for Growing Businesses.",
+    "We help businesses grow through software development, AI, automation, websites and digital marketing.",
+
   url: "https://shreetech.in",
 
   email: "sales.it@shreegroup.io",

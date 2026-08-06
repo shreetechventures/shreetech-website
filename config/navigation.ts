@@ -16,7 +16,11 @@ export const navigation = [
     href: "/resources",
   },
   {
-    title: "Our Story",
+    title: "About",
     href: "/about",
+  },
+  {
+    title: "Contact",
+    href: "/contact",
   },
 ];
