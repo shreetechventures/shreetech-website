@@ -17,7 +17,7 @@ export default function Solutions() {
         <SectionHeader
           badge="OUR SOLUTIONS"
           title="Solutions Designed For Business Growth"
-          description="Whether you're starting a new business or scaling an existing one, we provide practical technology solutions that help you grow."
+          description="Whether you&apos;re starting a new business or scaling an existing one, we provide practical technology solutions that help you grow."
         />
 
         <div className="mt-20 grid gap-8 md:grid-cols-2 xl:grid-cols-3">

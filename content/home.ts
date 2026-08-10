@@ -7,10 +7,10 @@
 //     "From modern websites and custom software to AI, automation, and digital marketing, we build technology that helps businesses grow faster, work smarter, and create lasting impact.",
 
 //   reassurance:
-//     "Every business is different. Let's build a solution around yours.",
+//     "Every business is different. Let&apos;s build a solution around yours.",
 
 //   primaryCTA: {
-//     label: "Let's Discuss Your Goals",
+//     label: "Let&apos;s Discuss Your Goals",
 //     href: "/contact",
 //   },
 
@@ -35,10 +35,10 @@ export const heroContent = {
     "We partner with growing businesses to build software, AI, automation, websites, and digital experiences that solve real problems, improve efficiency, and create long-term growth.",
 
   reassurance:
-    "Every business is unique. Let's build technology around yours.",
+    "Every business is unique. Let&apos;s build technology around yours.",
 
   primaryCTA: {
-    label: "Let's Discuss Your Goals",
+    label: "Let&apos;s Discuss Your Goals",
     href: "/contact",
   },
 

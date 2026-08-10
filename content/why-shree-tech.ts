@@ -82,7 +82,7 @@ export const whyFeatures: WhyFeatureItem[] = [
     icon: Handshake,
     title: "Long-Term Partnership",
     description:
-      "We don't disappear after launch. We continue supporting your business as it grows.",
+      "We don&apos;t disappear after launch. We continue supporting your business as it grows.",
   },
   {
     icon: ShieldCheck,
@@ -105,7 +105,7 @@ export const whyFeatures: WhyFeatureItem[] = [
 ];
 
 export const whyCTA = {
-  title: "Let's Build Something Great Together",
+  title: "Let&apos;s Build Something Great Together",
   description:
     "Partner with a technology company that genuinely cares about your business growth.",
   button: {

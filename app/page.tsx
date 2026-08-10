@@ -1,24 +1,23 @@
-import Hero from "@/components/hero/Hero";
+import Hero from "@/components/hero";
 import BusinessGoals from "@/components/business-goals";
 import WhyShreeTech from "@/components/why-shree-tech";
 import Solutions from "@/components/solutions";
-import Products from "@/components/products";
+import { ProductsGrid } from "@/components/products";
 import SuccessStories from "@/components/success-stories";
 import CTA from "@/components/cta";
+import Footer from "@/components/footer";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-            <BusinessGoals />
-                  <WhyShreeTech />
-                  
+      <BusinessGoals />
+      <WhyShreeTech />
       <Solutions />
-      <Products />
-
+      <ProductsGrid />
       <SuccessStories />
       <CTA />
-
+      <Footer />
     </>
   );
 }

@@ -40,7 +40,7 @@ export default function Section({
     <section
       id={id}
       className={cn(
-        "relative overflow-hidden py-20 md:py-28 lg:py-32",
+        "relative overflow-hidden py-10 md:py-28 lg:py-32",
         className
       )}
     >

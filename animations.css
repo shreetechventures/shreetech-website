@@ -1,0 +1,91 @@
+/* ===== Animations ===== */
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes spinSlow{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 6px 28px #0c5ee64a}50%{box-shadow:0 6px 38px #0c5ee680}}
+@keyframes nodeIn{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+
+.animate-rise{animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+.animate-fade-in{animation:fadeIn .9s cubic-bezier(.22,1,.36,1) .2s both}
+.growth-core{animation:pulseGlow 3s ease-in-out infinite}
+.map-node{animation:nodeIn .5s cubic-bezier(.22,1,.36,1) both}
+.map-node.node-top{animation-delay:.4s}
+.map-node.node-right{animation-delay:.55s}
+.map-node.node-bottom-right{animation-delay:.7s}
+.map-node.node-bottom{animation-delay:.85s}
+.map-node.node-left-bottom{animation-delay:1s}
+.map-node.node-left{animation-delay:1.15s}
+.orbit-one{animation:spinSlow 40s linear infinite}
+.orbit-two{animation:spinSlow 30s linear infinite reverse}
+
+/* Scroll reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+.reveal-in{opacity:1;transform:translateY(0)}
+
+/* Stagger children */
+.stagger>*{opacity:0;transform:translateY(28px);transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
+.stagger-in>*{opacity:1;transform:translateY(0)}
+.stagger-in>*:nth-child(1){transition-delay:.05s}
+.stagger-in>*:nth-child(2){transition-delay:.15s}
+.stagger-in>*:nth-child(3){transition-delay:.25s}
+.stagger-in>*:nth-child(4){transition-delay:.35s}
+.stagger-in>*:nth-child(5){transition-delay:.45s}
+.stagger-in>*:nth-child(6){transition-delay:.55s}
+
+/* Card hover */
+.goal-card,.solution-card,.service-card,.product-card,.story-card,.article-card,.testimonial-card{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease}
+.goal-card:hover,.solution-card:hover,.service-card:hover,.product-card:hover,.story-card:hover,.article-card:hover,.testimonial-card:hover{transform:translateY(-6px);box-shadow:0 16px 38px #0e2d6518}
+
+/* Button hover shimmer */
+.primary-button{position:relative;overflow:hidden}
+.primary-button:after{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent);transition:left .5s ease}
+.primary-button:hover:after{left:100%}
+
+/* Icon tile hover */
+.icon-tile,.product-symbol{transition:transform .3s ease}
+.goal-card:hover .icon-tile,.solution-card:hover .icon-tile,.product-card:hover .product-symbol{transform:scale(1.1) rotate(-4deg)}
+
+/* Link arrow nudge */
+.text-link b,.goal-card a b,.solution-card a b{transition:transform .2s ease;display:inline-block}
+.text-link:hover b,.goal-card a:hover b,.solution-card a:hover b{transform:translateX(4px)}
+
+/* Stats bar */
+.stats-bar{padding:40px 7.1%;background:linear-gradient(110deg,var(--navy),#0d2c6b);color:#fff;text-align:center}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:900px;margin:auto}
+.stat-item strong{display:block;font-size:34px;color:#fff;line-height:1}
+.stat-item small{font-size:11px;color:#a8c0ee;margin-top:6px;display:block}
+
+/* Testimonials */
+.testimonials-section{padding:55px 7.1%;background:#fbfcff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1050px;margin:auto}
+.testimonial-card{padding:25px;border:1px solid var(--line);border-radius:10px;background:#fff;position:relative}
+.quote-mark{font-size:48px;color:#d4e3ff;font-family:Georgia,serif;line-height:.6;display:block;margin-bottom:8px}
+.testimonial-card p{font-size:12px;line-height:1.65;color:#33405e;margin:0 0 18px}
+.testimonial-author strong{font-size:13px;display:block}
+.testimonial-author small{font-size:10px;color:var(--muted)}
+
+/* Form states */
+.form-error{color:#d64040!important}
+.form-success{color:#10a27a!important;font-weight:700!important}
+.contact-form button:disabled,.subscribe button:disabled{opacity:.6;cursor:wait}
+
+/* Timeline labels */
+.timeline-labels{display:grid;grid-template-columns:repeat(4,1fr);max-width:800px;margin:14px auto 0}
+.timeline-labels small{font-size:11px;color:var(--muted);font-weight:700}
+
+/* Story values */
+.story-values{display:grid;place-items:center;gap:14px}
+.story-values span{padding:12px 28px;border:1px solid #f0d9a8;border-radius:30px;background:#fffdf7;color:#b87a1e;font-size:13px;font-weight:700;animation:floatY 3s ease-in-out infinite}
+.story-values span:nth-child(2){animation-delay:.5s}
+.story-values span:nth-child(3){animation-delay:1s}
+
+@media(max-width:700px){
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:24px}
+  .stat-item strong{font-size:28px}
+  .testimonial-grid{grid-template-columns:1fr}
+  .timeline-labels{grid-template-columns:repeat(4,1fr)}
+  .timeline-labels small{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.stagger>*{opacity:1!important;transform:none!important}}

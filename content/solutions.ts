@@ -77,41 +77,41 @@ export const solutions: Solution[] = [
     title: "Website Development",
     description:
       "Professional websites designed to build trust, generate leads and grow your business.",
-    href: "/solutions/web-development",
+    href: "/contact?service=web-development",
   },
   {
     icon: Code2,
     title: "Custom Software",
     description:
       "Business software tailored specifically to your workflow and long-term goals.",
-    href: "/solutions/software-development",
+    href: "/contact?service=custom-software",
   },
   {
     icon: Smartphone,
     title: "Mobile App Development",
     description:
       "Native and cross-platform mobile applications for Android and iOS.",
-    href: "/solutions/mobile-app-development",
+    href: "/contact?service=mobile-app-development",
   },
   {
     icon: BrainCircuit,
     title: "AI Automation",
     description:
       "Automate repetitive work using AI-powered business solutions.",
-    href: "/solutions/ai-automation",
+    href: "/contact?service=ai-automation",
   },
   {
     icon: Megaphone,
     title: "Digital Marketing",
     description:
       "SEO, Google Ads and social media strategies that generate real business growth.",
-    href: "/solutions/digital-marketing",
+    href: "/contact?service=digital-marketing",
   },
   {
     icon: Globe,
     title: "Business Consulting",
     description:
       "Helping businesses choose the right technology and digital strategy.",
-    href: "/solutions/business-consulting",
+    href: "/contact?service=business-consulting",
   },
 ];

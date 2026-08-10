@@ -16,14 +16,14 @@ export default function CTA() {
           </span>
 
           <h2 className="mt-8 text-4xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl">
-            Let's Build Something
+            Let&apos;s Build Something
             <br />
             Amazing Together.
           </h2>
 
           <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-blue-100">
             Whether you need a professional website, custom software, AI
-            automation or digital marketing, we're ready to help your business
+            automation or digital marketing, we&apos;re ready to help your business
             move forward.
           </p>
 

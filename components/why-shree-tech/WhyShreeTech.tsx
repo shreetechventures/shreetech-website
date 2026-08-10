@@ -65,7 +65,7 @@ export default function WhyShreeTech() {
             <SectionHeader
               badge="WHY SHREE TECH"
               title="Technology Built Around Your Business."
-              description="We don't just build websites and software. We become your long-term technology partner, helping your business grow through practical digital solutions."
+              description="We don&apos;t just build websites and software. We become your long-term technology partner, helping your business grow through practical digital solutions."
               align="left"
             />
 

@@ -1,26 +1,43 @@
-export const navigation = [
+export type NavigationItem = {
+  label: string;
+  href: string;
+};
+
+export const navigation: NavigationItem[] = [
   {
-    title: "Solutions",
-    href: "/solutions",
+    label: "Home",
+    href: "/",
   },
   {
-    title: "Products",
-    href: "/products",
-  },
-  {
-    title: "Success Stories",
-    href: "/success-stories",
-  },
-  {
-    title: "Resources",
-    href: "/resources",
-  },
-  {
-    title: "About",
+    label: "About",
     href: "/about",
   },
   {
-    title: "Contact",
+    label: "Services",
+    href: "/services",
+  },
+  {
+    label: "Products",
+    href: "/products",
+  },
+  {
+    label: "Portfolio",
+    href: "/portfolio",
+  },
+  {
+    label: "Case Studies",
+    href: "/case-studies",
+  },
+  // {
+  //   label: "Resources",
+  //   href: "/resources",
+  // },
+  {
+    label: "Careers",
+    href: "/careers",
+  },
+  {
+    label: "Contact",
     href: "/contact",
   },
 ];
