@@ -2,39 +2,9 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
+import { contactFaqs } from "@/content/faqs";
 
-const faqs = [
-  {
-    question: "How quickly can you start my project?",
-    answer:
-      "Most projects begin within 3–7 working days after the proposal is approved and project requirements are finalized.",
-  },
-  {
-    question: "Do you work with startups and small businesses?",
-    answer:
-      "Yes. We work with startups, SMEs, and enterprises. Every solution is tailored according to your business size and goals.",
-  },
-  {
-    question: "Which services do you provide?",
-    answer:
-      "We offer Website Development, Custom Software, HRMS, Mobile App Development, AI Automation, Digital Marketing, Smart Business Card, Smart Review System and more.",
-  },
-  {
-    question: "How does your pricing work?",
-    answer:
-      "Our pricing depends on the scope and complexity of the project. After understanding your requirements, we&apos;ll provide a transparent quotation.",
-  },
-  {
-    question: "Do you provide ongoing support?",
-    answer:
-      "Yes. We provide maintenance, feature enhancements, technical support and long-term partnership after project delivery.",
-  },
-  {
-    question: "Can we schedule an online meeting?",
-    answer:
-      "Absolutely. We can schedule a Google Meet or Zoom meeting at your convenience to discuss your project.",
-  },
-];
+const faqs = contactFaqs;
 
 export default function FAQSection() {
   const [open, setOpen] = useState(0);
@@ -52,7 +22,7 @@ export default function FAQSection() {
             Frequently Asked Questions
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Got
             <span className="text-[#2563EB]"> Questions?</span>
           </h2>

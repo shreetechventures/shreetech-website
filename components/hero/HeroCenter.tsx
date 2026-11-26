@@ -5,27 +5,6 @@
 //       {/* Glow */}
 //       <div className="absolute inset-0 scale-125 rounded-full bg-blue-500/20 blur-3xl" />
 
-//       {/* Main Circle */}
-//       <div
-//         className="
-//           relative
-//           flex
-//           h-56
-//           w-56
-//           items-center
-//           justify-center
-//           rounded-full
-//           border-4
-//           border-white
-//           bg-gradient-to-br
-//           from-[#2563EB]
-//           via-[#1D4ED8]
-//           to-[#0D1B5E]
-//           shadow-[0_25px_60px_rgba(37,99,235,0.35)]
-//         "
-//       >
-//         {/* Inner Ring */}
-//         <div className="absolute inset-3 rounded-full border border-white/20" />
 
 //         {/* Content */}
 //         <div className="relative text-center">
@@ -34,11 +13,11 @@
 //             Shree Tech
 //           </p>
 
-//           <h3 className="mt-2 text-4xl font-extrabold leading-none text-white">
+//           <h3 className="mt-2 text-2xl sm:text-4xl font-extrabold leading-none text-white">
 //             Business
 //           </h3>
 
-//           <h3 className="text-4xl font-extrabold leading-none text-white">
+//           <h3 className="text-2xl sm:text-4xl font-extrabold leading-none text-white">
 //             Growth
 //           </h3>
 
@@ -116,11 +95,11 @@ export default function HeroCenter() {
 
         <div className="relative z-10 text-center">
 
-          <span className="text-[11px] font-semibold uppercase tracking-[0.45em] text-blue-100">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.3em] text-blue-100">
             SHREE TECH
           </span>
 
-          <h2 className="mt-5 text-[42px] font-black leading-none tracking-tight text-white">
+          <h2 className="mt-3 text-[42px] font-black leading-none tracking-tight text-white">
             Business
           </h2>
 
@@ -128,9 +107,9 @@ export default function HeroCenter() {
             Growth
           </h2>
 
-          <div className="mx-auto mt-5 h-px w-20 bg-gradient-to-r from-transparent via-white/70 to-transparent" />
+          <div className="mx-auto mt-3 h-px w-20 bg-gradient-to-r from-transparent via-white/70 to-transparent" />
 
-          <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.28em] text-blue-100">
+          <p className="mt-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-blue-100">
             Technology Partner
           </p>
 

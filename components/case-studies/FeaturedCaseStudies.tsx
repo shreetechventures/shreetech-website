@@ -18,7 +18,7 @@ const caseStudies = [
       "Traditional paper business cards were difficult to update, easy to lose and impossible to track.",
 
     solution:
-      "Built a complete digital networking platform with NFC, QR sharing, analytics, lead capture and mini websites.",
+      "Built a complete digital networking platform with NFC, QR sharing, analytics and lead capture.",
 
     technologies: [
       "Next.js",
@@ -71,7 +71,7 @@ const caseStudies = [
   },
 
   {
-    title: "HRMS",
+    title: "Sahyog HRMS",
     icon: Users,
     website: "https://hrms.business",
     challenge:
@@ -131,7 +131,7 @@ export default function FeaturedCaseStudies() {
             FEATURED CASE STUDIES
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             Solving Real Business
             <span className="text-[#2563EB]"> Challenges</span>

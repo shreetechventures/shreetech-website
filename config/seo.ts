@@ -1,16 +1,19 @@
 export const seo = {
-  defaultTitle: "Shree Tech Pvt. Ltd.",
+  defaultTitle:
+    "Shree Tech Softwares Pvt. Ltd. | IT Company in Satara",
 
   titleTemplate: "%s | Shree Tech",
 
   description:
-    "Technology Partner for Growing Businesses.",
+    "Software development company in Satara, Maharashtra: custom software, CRM, HRMS, ERP, websites, mobile apps and AI automation for Indian businesses.",
 
   keywords: [
     "Software Development Company Satara",
     "Website Development Company Satara",
     "Digital Marketing Agency Satara",
-    "AI Solutions",
-    "Business Automation",
+    "Custom Software Development India",
+    "ERP CRM HRMS Software",
+    "Mobile App Development Maharashtra",
+    "AI Automation for Business",
   ],
 };

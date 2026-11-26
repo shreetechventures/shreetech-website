@@ -100,7 +100,7 @@ export default function TechnologiesUsed() {
             TECHNOLOGY STACK
           </span>
 
-          <h2 className="mt-6 text-5xl font-black text-slate-900">
+          <h2 className="mt-6 text-3xl sm:text-5xl font-black text-slate-900">
 
             Modern Technologies
 
@@ -209,7 +209,7 @@ export default function TechnologiesUsed() {
 
               <ShieldCheck className="h-14 w-14" />
 
-              <h3 className="mt-6 text-4xl font-black">
+              <h3 className="mt-6 text-2xl sm:text-4xl font-black">
 
                 Enterprise-Ready Architecture
 

@@ -11,6 +11,7 @@ import {
 import { notFound } from "next/navigation";
 
 import JsonLd from "@/components/seo/JsonLd";
+import { ogImage } from "@/lib/seo";
 
 import {
   getProductPage,
@@ -56,13 +57,15 @@ export async function generateMetadata({
       url,
       title: product.metaTitle,
       description: product.metaDescription,
-      siteName: "Shree Tech Pvt. Ltd.",
+      siteName: "Shree Tech Softwares Pvt. Ltd.",
+      images: [ogImage],
     },
 
     twitter: {
       card: "summary_large_image",
       title: product.metaTitle,
       description: product.metaDescription,
+      images: [ogImage.url],
     },
   };
 }
@@ -83,13 +86,19 @@ export default async function ProductPage({
 
   const productSchema = {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    ...(product.kind === "service"
+      ? {
+          "@type": "Service",
+          serviceType: product.name,
+          areaServed: { "@type": "Country", name: "India" },
+        }
+      : {
+          "@type": "SoftwareApplication",
+          applicationCategory: "BusinessApplication",
+          operatingSystem: "Web",
+        }),
 
     name: product.name,
-
-    applicationCategory: "BusinessApplication",
-
-    operatingSystem: "Web",
 
     description: product.metaDescription,
 
@@ -97,7 +106,7 @@ export default async function ProductPage({
 
     provider: {
       "@type": "Organization",
-      name: "Shree Tech Pvt. Ltd.",
+      name: "Shree Tech Softwares Pvt. Ltd.",
       url: "https://shreetech.in",
     },
   };
@@ -158,7 +167,7 @@ export default async function ProductPage({
         ]}
       />
 
-      <main>
+      <div>
         {/* HERO */}
 
         <section className="bg-gradient-to-b from-blue-50 to-white py-20 md:py-28">
@@ -396,7 +405,7 @@ export default async function ProductPage({
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

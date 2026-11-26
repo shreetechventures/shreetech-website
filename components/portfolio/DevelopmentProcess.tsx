@@ -72,7 +72,7 @@ export default function DevelopmentProcess() {
             DEVELOPMENT PROCESS
           </span>
 
-          <h2 className="mt-6 text-5xl font-black text-slate-900">
+          <h2 className="mt-6 text-3xl sm:text-5xl font-black text-slate-900">
 
             From Idea
 
@@ -180,7 +180,7 @@ export default function DevelopmentProcess() {
 
           <Rocket className="mx-auto h-14 w-14" />
 
-          <h3 className="mt-6 text-4xl font-black">
+          <h3 className="mt-6 text-2xl sm:text-4xl font-black">
 
             Every Great Product Starts With One Conversation
 

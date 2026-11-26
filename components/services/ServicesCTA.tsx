@@ -50,7 +50,7 @@ export default function ServicesCTA() {
 
           {/* Heading */}
 
-          <h2 className="mt-8 text-5xl font-black leading-tight text-white lg:text-6xl">
+          <h2 className="mt-8 text-3xl sm:text-5xl font-black leading-tight text-white lg:text-6xl">
 
             Let&apos;s Build Your
 
@@ -100,7 +100,7 @@ export default function ServicesCTA() {
             </Link>
 
             <Link
-              href="tel:+917588057425"
+              href="tel:+919185040789"
               className="
                 inline-flex
                 h-16

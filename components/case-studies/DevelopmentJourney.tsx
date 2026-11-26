@@ -77,7 +77,7 @@ export default function DevelopmentJourney() {
             DEVELOPMENT PROCESS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             From
             <span className="text-[#2563EB]"> Idea To Deployment</span>
           </h2>
@@ -155,7 +155,7 @@ export default function DevelopmentJourney() {
 
         <div className="mt-20 rounded-[36px] bg-gradient-to-r from-[#0D1B5E] via-[#1D4ED8] to-[#2563EB] p-12 text-center text-white shadow-2xl">
 
-          <h3 className="text-4xl font-black">
+          <h3 className="text-2xl sm:text-4xl font-black">
 
             Built With Quality At Every Step
 

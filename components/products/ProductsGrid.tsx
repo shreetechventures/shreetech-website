@@ -1,83 +1,22 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  CreditCard,
-  Star,
-  Users,
-  Briefcase,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 
-const products = [
-  {
-    icon: CreditCard,
-    title: "Smart Digital Business Card",
-    status: "Live",
-    website: "https://thesmartcard.in",
-    websiteLabel: "thesmartcard.in",
-    description:
-      "Professional NFC & QR-powered digital business cards with lead capture, analytics and mini websites.",
-    technologies: ["Next.js", "Node.js", "PostgreSQL", "Cloud"],
-    features: [
-      "Digital Profile",
-      "QR Code",
-      "Lead Capture",
-      "Mini Website",
-    ],
-  },
+import { productCatalog } from "@/content/product-catalog";
 
-  {
-    icon: Star,
-    title: "Smart Review System",
-    status: "Live",
-    website: "https://thesmartcard.in",
-    websiteLabel: "thesmartcard.in",
-    description:
-      "Collect Google reviews, manage customer feedback and improve your online reputation using smart QR technology.",
-    technologies: ["Next.js", "AI", "Google Reviews", "Analytics"],
-    features: [
-      "Google Reviews",
-      "Private Feedback",
-      "QR Reviews",
-      "Analytics",
-    ],
-  },
+interface ProductsGridProps {
+  /**
+   * "home": the compact set used on the landing page (4 columns on wide screens).
+   * "all": every product and service (used on the Products page, 3 columns).
+   */
+  variant?: "home" | "all";
+}
 
-  {
-    icon: Users,
-    title: "HRMS",
-    status: "Live",
-    website: "https://hrms.business",
-    websiteLabel: "hrms.business",
-    description:
-      "Complete Human Resource Management platform including attendance, payroll, leave, employee records and reporting.",
-    technologies: ["Next.js", "Supabase", "PostgreSQL", "Cloud"],
-    features: [
-      "Attendance",
-      "Payroll",
-      "Leave",
-      "Employee Portal",
-    ],
-  },
+export default function ProductsGrid({ variant = "home" }: ProductsGridProps) {
+  const products =
+    variant === "all"
+      ? productCatalog
+      : productCatalog.filter((product) => product.onHome);
 
-  {
-    icon: Briefcase,
-    title: "360 CRM",
-    status: "Live",
-    website: "https://360crm.business",
-    websiteLabel: "360crm.business",
-    description:
-      "Modern CRM platform with lead management, WhatsApp automation, campaigns and AI-powered workflows.",
-    technologies: ["React", "Node.js", "Supabase", "AI"],
-    features: [
-      "Lead Management",
-      "Automation",
-      "Campaigns",
-      "WhatsApp",
-    ],
-  },
-];
-
-export default function ProductsGrid() {
   return (
     <section className="relative overflow-hidden bg-white py-24">
 
@@ -95,7 +34,7 @@ export default function ProductsGrid() {
             OUR PRODUCTS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Products That Help
             <span className="text-[#2563EB]"> Businesses Grow</span>
           </h2>
@@ -110,7 +49,11 @@ export default function ProductsGrid() {
 
         {/* Grid */}
 
-        <div className="mt-20 grid gap-8 md:grid-cols-2 xl:grid-cols-4">
+        <div
+          className={`mt-20 grid gap-8 md:grid-cols-2 ${
+            variant === "all" ? "lg:grid-cols-3" : "xl:grid-cols-4"
+          }`}
+        >
 
           {products.map((product) => {
 
@@ -120,9 +63,10 @@ export default function ProductsGrid() {
             return (
 
               <div
-                key={product.title}
+                key={product.slug}
                 className="
                   group
+                  relative
                   flex
                   flex-col
                   rounded-[30px]
@@ -173,12 +117,14 @@ export default function ProductsGrid() {
 
                   <span
                     className={`rounded-full px-3 py-1 text-xs font-bold ${
-                      isLive
-                        ? "bg-green-100 text-green-700"
-                        : "bg-amber-100 text-amber-700"
+                      product.kind
+                        ? "bg-blue-100 text-[#2563EB]"
+                        : isLive
+                          ? "bg-green-100 text-green-700"
+                          : "bg-amber-100 text-amber-700"
                     }`}
                   >
-                    {product.status}
+                    {product.kind ?? product.status}
                   </span>
 
                 </div>
@@ -186,7 +132,16 @@ export default function ProductsGrid() {
                 {/* Title */}
 
                 <h3 className="mt-8 text-2xl font-bold text-slate-900">
-                  {product.title}
+                  {variant === "all" ? (
+                    <Link
+                      href={`/products/${product.slug}`}
+                      className="after:absolute after:inset-0 focus-visible:outline-offset-4"
+                    >
+                      {product.title}
+                    </Link>
+                  ) : (
+                    product.title
+                  )}
                 </h3>
 
                 {/* Description */}
@@ -220,26 +175,34 @@ export default function ProductsGrid() {
 
                 {/* CTA */}
 
-                <div className="mt-auto pt-8">
+                <div className="relative z-10 mt-auto flex flex-wrap items-center justify-between gap-x-4 gap-y-3 pt-8">
 
                   <Link
-                    href={isLive ? "/contact" : "#"}
-                    className={`
-                      inline-flex items-center font-semibold
-                      ${
-                        isLive
-                          ? "text-[#2563EB]"
-                          : "cursor-default text-slate-400"
-                      }
-                    `}
+                    href={
+                      variant === "all"
+                        ? `/products/${product.slug}`
+                        : isLive
+                          ? "/contact"
+                          : "#"
+                    }
+                    className="inline-flex items-center font-semibold text-[#2563EB]"
                   >
-                    {isLive ? "Request Demo" : "Coming Soon"}
-
-                    {isLive && (
-                      <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-                    )}
-
+                    {variant === "all" ? "Learn More" : "Request Demo"}
+                    <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
                   </Link>
+
+                  {product.website && (
+                    <a
+                      href={product.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-sm font-medium text-slate-500 transition-colors hover:text-[#2563EB]"
+                    >
+                      {product.websiteLabel}
+                      <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                      <span className="sr-only">(opens in a new tab)</span>
+                    </a>
+                  )}
 
                 </div>
 

@@ -10,11 +10,11 @@ export default function Logo() {
     >
       <Image
         src="/images/logo.png"
-        alt="Shree Tech Pvt. Ltd."
-        width={180}
+        alt="Shree Tech Softwares Pvt. Ltd."
+        width={96}
         height={60}
         priority
-        className="h-12 w-auto object-contain lg:h-14"
+        className="h-14 w-auto object-contain lg:h-16"
       />
     </Link>
   );

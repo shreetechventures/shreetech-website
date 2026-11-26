@@ -3,7 +3,7 @@ import {
   Star,
   Users,
   Briefcase,
-  Globe,
+  MessageCircle,
   ImageIcon,
   ArrowRight,
 } from "lucide-react";
@@ -27,26 +27,26 @@ const showcase = [
   },
   {
     icon: Users,
-    title: "HRMS",
+    title: "Sahyog HRMS",
     subtitle: "Human Resource Management",
     description:
-      "Attendance, payroll, employee records, leave management and performance tracking in one centralized platform.",
+      "Biometric, GPS and face attendance, payroll with PF, ESI, PT and TDS, leave management and payslips on the employee app.",
     color: "from-[#0284C7] to-[#2563EB]",
   },
   {
     icon: Briefcase,
-    title: "360 CRM",
+    title: "360CRM",
     subtitle: "Sales & Customer Platform",
     description:
-      "Manage leads, customers, quotations, WhatsApp campaigns and AI-powered automations from one dashboard.",
+      "Manage leads, tasks, attendance, email, SMS and WhatsApp campaigns, invoices and live dashboards from one platform.",
     color: "from-[#0D1B5E] to-[#2563EB]",
   },
   {
-    icon: Globe,
-    title: "Mini Website",
-    subtitle: "Professional Online Presence",
+    icon: MessageCircle,
+    title: "ChatLynk",
+    subtitle: "WhatsApp Bulk Messaging",
     description:
-      "Beautiful responsive business websites integrated directly with Smart Digital Business Cards.",
+      "Send WhatsApp campaigns to thousands of contacts with send pacing, auto-responders and contact management, at ₹0 per message.",
     color: "from-[#2563EB] to-[#3B82F6]",
   },
   {
@@ -77,7 +77,7 @@ export default function ProductShowcase() {
             PRODUCT SHOWCASE
           </span>
 
-          <h2 className="mt-6 text-5xl font-black text-slate-900">
+          <h2 className="mt-6 text-3xl sm:text-5xl font-black text-slate-900">
 
             Technology That
 
@@ -146,7 +146,7 @@ export default function ProductShowcase() {
                       {item.subtitle}
                     </p>
 
-                    <h3 className="mt-3 text-4xl font-black text-slate-900">
+                    <h3 className="mt-3 text-2xl sm:text-4xl font-black text-slate-900">
                       {item.title}
                     </h3>
 

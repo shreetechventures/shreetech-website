@@ -2,49 +2,9 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
+import { productFaqs } from "@/content/faqs";
 
-const faqs = [
-  {
-    question: "Can I request a live demo before purchasing?",
-    answer:
-      "Yes. We offer a free product demonstration so you can explore the features, understand how the product works and determine whether it fits your business requirements.",
-  },
-  {
-    question: "Are your products cloud-based?",
-    answer:
-      "Yes. Our products are cloud-based and can be securely accessed from anywhere using a web browser or supported mobile devices.",
-  },
-  {
-    question: "Can your products be customized?",
-    answer:
-      "Absolutely. We can customize workflows, branding, modules and integrations to match your business processes.",
-  },
-  {
-    question: "Do you provide installation and onboarding?",
-    answer:
-      "Yes. Our team assists with setup, data migration, onboarding sessions and user training to ensure a smooth transition.",
-  },
-  {
-    question: "Do you provide ongoing support?",
-    answer:
-      "Yes. We provide continuous technical support, maintenance, feature enhancements and regular product updates.",
-  },
-  {
-    question: "Can multiple products work together?",
-    answer:
-      "Yes. Our vision is to create a connected business ecosystem where our products integrate seamlessly and share data efficiently.",
-  },
-  {
-    question: "Are your products suitable for small businesses?",
-    answer:
-      "Yes. Our products are designed to support startups, small businesses and enterprises with solutions that scale as your business grows.",
-  },
-  {
-    question: "How do I get started?",
-    answer:
-      "Simply contact our team for a free consultation. We&apos;ll understand your business needs, recommend the right products and schedule a live demonstration.",
-  },
-];
+const faqs = productFaqs;
 
 export default function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
@@ -72,7 +32,7 @@ export default function FAQ() {
             FREQUENTLY ASKED QUESTIONS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             Questions?
 

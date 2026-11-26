@@ -1,38 +1,6 @@
-/**
- * NOTE:
- * Replace these sample testimonials with real customer reviews
- * as your client portfolio grows.
- */
+import { Quote, Star, Building2 } from "lucide-react";
 
-import {
-  Quote,
-  Star,
-  Building2,
-} from "lucide-react";
-
-const testimonials = [
-  {
-    name: "Rahul Patil",
-    company: "Manufacturing Business",
-    rating: 5,
-    feedback:
-      "Shree Tech understood our requirements perfectly and delivered a modern solution that improved our daily operations significantly.",
-  },
-  {
-    name: "Sneha Kulkarni",
-    company: "Healthcare Organization",
-    rating: 5,
-    feedback:
-      "The HRMS platform simplified employee management and attendance tracking. The support team has been responsive throughout.",
-  },
-  {
-    name: "Amit Deshmukh",
-    company: "Retail Business",
-    rating: 5,
-    feedback:
-      "The Smart Review System helped us collect more customer feedback and improve our Google Business profile in a short time.",
-  },
-];
+import { testimonials } from "@/content/testimonials";
 
 const stats = [
   {
@@ -54,6 +22,8 @@ const stats = [
 ];
 
 export default function Testimonials() {
+  const hasReviews = testimonials.length > 0;
+
   return (
     <section className="relative overflow-hidden bg-white py-24">
 
@@ -70,12 +40,12 @@ export default function Testimonials() {
         <div className="mx-auto max-w-3xl text-center">
 
           <span className="inline-flex rounded-full border border-blue-100 bg-blue-50 px-5 py-2 text-xs font-bold uppercase tracking-[0.35em] text-[#2563EB]">
-            CLIENT FEEDBACK
+            {hasReviews ? "CLIENT FEEDBACK" : "OUR APPROACH"}
           </span>
 
-          <h2 className="mt-6 text-5xl font-black text-slate-900">
+          <h2 className="mt-6 text-3xl sm:text-5xl font-black text-slate-900">
 
-            Trusted By
+            {hasReviews ? "Trusted By" : "Built For"}
 
             <span className="text-[#2563EB]"> Growing Businesses</span>
 
@@ -92,6 +62,7 @@ export default function Testimonials() {
 
         {/* Testimonials */}
 
+        {hasReviews && (
         <div className="mt-20 grid gap-8 lg:grid-cols-3">
 
           {testimonials.map((item) => (
@@ -131,7 +102,7 @@ export default function Testimonials() {
 
               <p className="mt-6 leading-8 text-slate-600">
 
-                "{item.feedback}"
+                &ldquo;{item.feedback}&rdquo;
 
               </p>
 
@@ -162,10 +133,11 @@ export default function Testimonials() {
           ))}
 
         </div>
+        )}
 
         {/* Stats */}
 
-        <div className="mt-24 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
 
           {stats.map((stat) => (
 
@@ -174,7 +146,7 @@ export default function Testimonials() {
               className="rounded-[28px] bg-gradient-to-br from-[#0D1B5E] via-[#1D4ED8] to-[#2563EB] p-8 text-center text-white shadow-xl"
             >
 
-              <h3 className="text-5xl font-black">
+              <h3 className="text-3xl sm:text-5xl font-black">
 
                 {stat.value}
 
@@ -196,7 +168,7 @@ export default function Testimonials() {
 
         <div className="mt-20 rounded-[36px] border border-blue-100 bg-blue-50 p-12 text-center">
 
-          <h3 className="text-4xl font-black text-slate-900">
+          <h3 className="text-2xl sm:text-4xl font-black text-slate-900">
 
             Your Success Story Could Be Next
 

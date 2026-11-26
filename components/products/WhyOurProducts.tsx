@@ -30,7 +30,7 @@ const reasons = [
     icon: TrendingUp,
     title: "Designed For Growth",
     description:
-      "Whether you&apos;re a startup or an enterprise, our products scale as your business grows.",
+      "Whether you're a startup or an enterprise, our products scale as your business grows.",
   },
   {
     icon: Headset,
@@ -70,7 +70,7 @@ export default function WhyOurProducts() {
             WHY OUR PRODUCTS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             More Than Software.
 
@@ -168,7 +168,7 @@ export default function WhyOurProducts() {
 
             <div>
 
-              <h3 className="text-4xl font-black">
+              <h3 className="text-2xl sm:text-4xl font-black">
 
                 Built Today.
 
@@ -193,7 +193,7 @@ export default function WhyOurProducts() {
 
               <div className="rounded-2xl bg-white/10 p-6 text-center backdrop-blur">
 
-                <h3 className="text-4xl font-black">
+                <h3 className="text-2xl sm:text-4xl font-black">
                   Cloud
                 </h3>
 
@@ -205,7 +205,7 @@ export default function WhyOurProducts() {
 
               <div className="rounded-2xl bg-white/10 p-6 text-center backdrop-blur">
 
-                <h3 className="text-4xl font-black">
+                <h3 className="text-2xl sm:text-4xl font-black">
                   AI
                 </h3>
 
@@ -217,7 +217,7 @@ export default function WhyOurProducts() {
 
               <div className="rounded-2xl bg-white/10 p-6 text-center backdrop-blur">
 
-                <h3 className="text-4xl font-black">
+                <h3 className="text-2xl sm:text-4xl font-black">
                   Secure
                 </h3>
 
@@ -229,7 +229,7 @@ export default function WhyOurProducts() {
 
               <div className="rounded-2xl bg-white/10 p-6 text-center backdrop-blur">
 
-                <h3 className="text-4xl font-black">
+                <h3 className="text-2xl sm:text-4xl font-black">
                   24×7
                 </h3>
 

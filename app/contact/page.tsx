@@ -1,37 +1,3 @@
-// import {
-//   ContactHero,
-//   ContactInfo,
-//   ContactForm,
-//   OfficeSection,
-//   FAQSection,
-//   ContactCTA,
-// } from "@/components/contact";
-
-// import Footer from "@/components/footer";
-
-// export default function ContactPage() {
-//   return (
-//     <>
-//       <ContactHero />
-
-//       <ContactInfo />
-
-//       <ContactForm />
-
-//       <OfficeSection />
-
-//       <FAQSection />
-
-//       <ContactCTA />
-
-//       <Footer />
-//     </>
-//   );
-// }
-
-
-
-
 import { Suspense } from "react";
 
 import {
@@ -42,14 +8,37 @@ import {
   FAQSection,
   ContactCTA,
 } from "@/components/contact";
+import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
+import FaqSchema from "@/components/seo/FaqSchema";
+import JsonLd from "@/components/seo/JsonLd";
 
-import Footer from "@/components/footer";
+import { contactFaqs } from "@/content/faqs";
+import { siteConfig } from "@/config/site";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata = buildMetadata({
+  title: "Contact Us – Get a Free Consultation",
+  description:
+    "Talk to Shree Tech about your website, software, app or automation project. Call, WhatsApp, email or visit our office in Kodoli, Satara, Maharashtra.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (
     <>
-      <ContactHero />
+      <BreadcrumbSchema items={[{ name: "Contact", path: "/contact" }]} />
+      <FaqSchema faqs={contactFaqs} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          name: `Contact ${siteConfig.shortName}`,
+          url: `${siteConfig.url}/contact`,
+          about: { "@id": `${siteConfig.url}/#organization` },
+        }}
+      />
 
+      <ContactHero />
       <ContactInfo />
 
       <Suspense
@@ -67,12 +56,8 @@ export default function ContactPage() {
       </Suspense>
 
       <OfficeSection />
-
       <FAQSection />
-
       <ContactCTA />
-
-      <Footer />
     </>
   );
 }

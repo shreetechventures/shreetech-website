@@ -50,7 +50,7 @@ export default function ProductsCTA() {
 
           {/* Heading */}
 
-          <h2 className="mt-8 text-5xl font-black leading-tight text-white lg:text-6xl">
+          <h2 className="mt-8 text-3xl sm:text-5xl font-black leading-tight text-white lg:text-6xl">
 
             Build Your Digital
 
@@ -102,7 +102,7 @@ export default function ProductsCTA() {
             </Link>
 
             <Link
-              href="tel:+917588057425"
+              href="tel:+919185040789"
               className="
                 inline-flex
                 h-16

@@ -42,7 +42,7 @@ const reasons = [
     icon: TrendingUp,
     title: "Growth Partnership",
     description:
-      "We don&apos;t just complete projects—we become your long-term technology partner focused on business success.",
+      "We don't just complete projects—we become your long-term technology partner focused on business success.",
   },
 ];
 
@@ -70,7 +70,7 @@ export default function WhyOurServices() {
             WHY CHOOSE SHREE TECH
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Technology That Creates
             <span className="text-[#2563EB]"> Business Value</span>
           </h2>
@@ -161,7 +161,7 @@ export default function WhyOurServices() {
 
             <div>
 
-              <h3 className="text-4xl font-black">
+              <h3 className="text-2xl sm:text-4xl font-black">
 
                 Your Success Is Our Priority
 

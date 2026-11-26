@@ -1,135 +1,49 @@
-// import HeroCenter from "./HeroCenter";
-// import HeroNode from "./HeroNode";
+// (older commented-out versions removed)
+"use client";
 
-// import { heroNodes } from "@/content/diagram";
-
-// export default function HeroDiagram() {
-//   return (
-//     <div className="relative hidden items-center justify-center lg:flex">
-
-//       <div className="relative h-[760px] w-[760px]">
-
-//         {/* Background Glow */}
-//         <div className="absolute left-1/2 top-1/2 h-[620px] w-[620px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-100/70 blur-[120px]" />
-
-//         <div className="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-200/30 blur-[80px]" />
-
-//         {/* Decorative Dots */}
-//         <div className="absolute left-10 top-24 h-3 w-3 rounded-full bg-blue-300" />
-//         <div className="absolute right-20 top-16 h-2 w-2 rounded-full bg-blue-400" />
-//         <div className="absolute bottom-16 left-16 h-2 w-2 rounded-full bg-blue-300" />
-//         <div className="absolute bottom-10 right-24 h-3 w-3 rounded-full bg-blue-400" />
-
-//         {/* SVG */}
-//         <svg
-//           className="absolute inset-0 h-full w-full"
-//           viewBox="0 0 760 760"
-//           fill="none"
-//         >
-//           {/* Outer Ring */}
-//           <circle
-//             cx="380"
-//             cy="380"
-//             r="285"
-//             stroke="#DBEAFE"
-//             strokeWidth="2"
-//           />
-
-//           {/* Middle Ring */}
-//           <circle
-//             cx="380"
-//             cy="380"
-//             r="200"
-//             stroke="#BFDBFE"
-//             strokeWidth="2"
-//             strokeDasharray="8 8"
-//           />
-
-//           {/* Inner Ring */}
-//           <circle
-//             cx="380"
-//             cy="380"
-//             r="120"
-//             stroke="#E0E7FF"
-//             strokeWidth="1.5"
-//           />
-
-//           {/* Connection Lines */}
-//           <g stroke="#BFDBFE" strokeWidth="2">
-
-//             <line x1="380" y1="380" x2="380" y2="95" />
-
-//             <line x1="380" y1="380" x2="585" y2="190" />
-
-//             <line x1="380" y1="380" x2="585" y2="570" />
-
-//             <line x1="380" y1="380" x2="380" y2="665" />
-
-//             <line x1="380" y1="380" x2="175" y2="570" />
-
-//             <line x1="380" y1="380" x2="175" y2="190" />
-
-//           </g>
-
-//           {/* Connection Dots */}
-
-//           {[
-//             [380,95],
-//             [585,190],
-//             [585,570],
-//             [380,665],
-//             [175,570],
-//             [175,190],
-//           ].map(([x,y],index)=>(
-//             <g key={index}>
-//               <circle
-//                 cx={x}
-//                 cy={y}
-//                 r="9"
-//                 fill="#2563EB"
-//               />
-
-//               <circle
-//                 cx={x}
-//                 cy={y}
-//                 r="16"
-//                 fill="#2563EB"
-//                 opacity="0.15"
-//               />
-//             </g>
-//           ))}
-
-//         </svg>
-
-//         {/* Center */}
-//         <HeroCenter />
-
-//         {/* Nodes */}
-
-//         {heroNodes.map((node) => (
-//           <HeroNode
-//             key={node.title}
-//             {...node}
-//           />
-//         ))}
-
-//       </div>
-
-//     </div>
-//   );
-// }
+import { useEffect, useRef, useState } from "react";
 
 import HeroCenter from "./HeroCenter";
 import HeroNode from "./HeroNode";
 
 import { heroNodes } from "@/content/diagram";
 
-// export default function HeroDiagram() {
-//   return (
-//     <div className="relative flex h-[720px] w-full items-center justify-center lg:h-[820px]">
+const CANVAS = 700;
+
+/** Scales the fixed 700px diagram to fit whatever width its column has. */
 export default function HeroDiagram() {
+  const boxRef = useRef<HTMLDivElement>(null);
+  const [scale, setScale] = useState(0.8);
+
+  useEffect(() => {
+    const el = boxRef.current;
+    if (!el) return;
+    const update = () => setScale(Math.min(1, el.clientWidth / CANVAS));
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="relative flex h-[700px] w-[700px] scale-90 items-center justify-center xl:scale-100">
+    <div
+      ref={boxRef}
+      className="relative w-full max-w-[700px]"
+      style={{ height: CANVAS * scale }}
+    >
+      <div
+        className="absolute left-0 top-0 origin-top-left"
+        style={{ width: CANVAS, height: CANVAS, transform: `scale(${scale})` }}
+      >
+        <DiagramCanvas />
+      </div>
+    </div>
+  );
+}
+
+function DiagramCanvas() {
+  return (
+    <div className="relative flex h-[700px] w-[700px] items-center justify-center">
       {/* Background Glow */}
       <div className="absolute left-1/2 top-1/2 h-[650px] w-[650px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-r from-blue-100/70 to-sky-100/50 blur-[180px]" />
 
@@ -171,7 +85,7 @@ export default function HeroDiagram() {
         fill="none"
       >
         <defs>
-          <linearGradient id="orbitGradient" x1="0" y1="0" x2="900" y2="900">
+          <linearGradient id="orbitGradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="900">
             <stop offset="0%" stopColor="#60A5FA" />
             <stop offset="100%" stopColor="#2563EB" />
           </linearGradient>
@@ -229,12 +143,6 @@ export default function HeroDiagram() {
 
         {/* End Points */}
         {[
-          // [450, 115],
-          // [690, 220],
-          // [690, 680],
-          // [450, 785],
-          // [210, 680],
-          // [210, 220],
           [450, 80],
           [735, 200],
           [735, 700],

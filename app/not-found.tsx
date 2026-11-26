@@ -1,13 +1,20 @@
+import type { Metadata } from "next";
+
 import Link from "next/link";
 import { Home, ArrowLeft } from "lucide-react";
 
+export const metadata: Metadata = {
+  title: "Page Not Found",
+  robots: { index: false, follow: false },
+};
+
 export default function NotFound() {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gradient-to-b from-white to-blue-50 px-6">
+    <div className="flex min-h-screen items-center justify-center bg-gradient-to-b from-white to-blue-50 px-6">
       <div className="max-w-2xl text-center">
         <p className="text-8xl font-black text-[#2563EB]">404</p>
 
-        <h1 className="mt-6 text-4xl font-black text-slate-900">
+        <h1 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900">
           Page Not Found
         </h1>
 
@@ -33,6 +40,6 @@ export default function NotFound() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

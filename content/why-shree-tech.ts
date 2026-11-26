@@ -1,50 +1,4 @@
-// import {
-//   BriefcaseBusiness,
-//   Cpu,
-//   Handshake,
-//   Headset,
-//   Rocket,
-//   ShieldCheck,
-// } from "lucide-react";
 
-// export const whyShreeTech = [
-//   {
-//     icon: BriefcaseBusiness,
-//     title: "Business First",
-//     description:
-//       "We understand your business before recommending technology.",
-//   },
-//   {
-//     icon: Cpu,
-//     title: "Modern Technology",
-//     description:
-//       "Scalable, secure and future-ready digital solutions.",
-//   },
-//   {
-//     icon: Handshake,
-//     title: "Long-Term Partnership",
-//     description:
-//       "We believe in building lasting relationships with every client.",
-//   },
-//   {
-//     icon: ShieldCheck,
-//     title: "Transparent Process",
-//     description:
-//       "Clear communication, predictable timelines and complete visibility.",
-//   },
-//   {
-//     icon: Headset,
-//     title: "Dedicated Support",
-//     description:
-//       "Our team is always available to support your business growth.",
-//   },
-//   {
-//     icon: Rocket,
-//     title: "Future Ready",
-//     description:
-//       "Technology designed to scale as your business grows.",
-//   },
-// ];
 
 
 import {
@@ -82,7 +36,7 @@ export const whyFeatures: WhyFeatureItem[] = [
     icon: Handshake,
     title: "Long-Term Partnership",
     description:
-      "We don&apos;t disappear after launch. We continue supporting your business as it grows.",
+      "We don't disappear after launch. We continue supporting your business as it grows.",
   },
   {
     icon: ShieldCheck,
@@ -105,7 +59,7 @@ export const whyFeatures: WhyFeatureItem[] = [
 ];
 
 export const whyCTA = {
-  title: "Let&apos;s Build Something Great Together",
+  title: "Let's Build Something Great Together",
   description:
     "Partner with a technology company that genuinely cares about your business growth.",
   button: {

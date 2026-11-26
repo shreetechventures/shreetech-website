@@ -1,15 +1,6 @@
 // import { whyShreeTech } from "@/content/why-shree-tech";
 // import WhyCard from "./WhyCard";
 
-// export default function WhyShreeTech() {
-//   return (
-//     <section className="bg-white py-28">
-//       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-//         {/* Section Header */}
-//         <div className="mx-auto max-w-3xl text-center">
-//           <span className="text-sm font-semibold uppercase tracking-[0.25em] text-[var(--primary)]">
-//             WHY SHREE TECH
-//           </span>
 
 //           <h2 className="mt-5 text-4xl font-bold tracking-tight text-slate-900 md:text-6xl">
 //             Why Businesses
@@ -23,21 +14,6 @@
 //           </p>
 //         </div>
 
-//         {/* Cards */}
-//         <div className="mt-20 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-//           {whyShreeTech.map((item) => (
-//             <WhyCard
-//               key={item.title}
-//               icon={item.icon}
-//               title={item.title}
-//               description={item.description}
-//             />
-//           ))}
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
 
 
 

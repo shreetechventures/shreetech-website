@@ -4,23 +4,6 @@
 //   Handshake,
 // } from "lucide-react";
 
-// const items = [
-//   {
-//     icon: BriefcaseBusiness,
-//     title: "Business-First Approach",
-//     text: "We understand your goals first",
-//   },
-//   {
-//     icon: Cpu,
-//     title: "Modern Technology",
-//     text: "Scalable, secure & future-ready",
-//   },
-//   {
-//     icon: Handshake,
-//     title: "Long-Term Partnership",
-//     text: "We grow when you grow",
-//   },
-// ];
 
 // export default function HeroFeatures() {
 //   return (
@@ -37,16 +20,6 @@
 //                 {item.title}
 //               </h4>
 
-//               <p className="mt-1 text-sm text-slate-500">
-//                 {item.text}
-//               </p>
-//             </div>
-//           </div>
-//         );
-//       })}
-//     </div>
-//   );
-// }
 
 import {
   BriefcaseBusiness,
@@ -72,7 +45,7 @@ const features = [
     icon: Handshake,
     title: "Long-Term Partnership",
     description:
-      "We don&apos;t just deliver projects—we become your long-term technology partner for continuous growth.",
+      "We don't just deliver projects—we become your long-term technology partner for continuous growth.",
   },
 ];
 

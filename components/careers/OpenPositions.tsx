@@ -1,68 +1,119 @@
 import Link from "next/link";
+import JsonLd from "@/components/seo/JsonLd";
 import {
   ArrowRight,
   Briefcase,
   Clock3,
   MapPin,
   Laptop,
+  CheckCircle2,
+  Users,
 } from "lucide-react";
+
+const APPLY_EMAIL = "sumit@shreegroup.io";
 
 const positions = [
   {
-    title: "Frontend Developer",
-    department: "Engineering",
-    type: "Full Time",
-    location: "Satara / Remote",
-    experience: "1-3 Years",
-    description:
-      "Build modern web applications using Next.js, React, TypeScript and Tailwind CSS.",
-  },
-  {
-    title: "Backend Developer",
-    department: "Engineering",
-    type: "Full Time",
-    location: "Satara",
-    experience: "1-3 Years",
-    description:
-      "Develop scalable APIs, databases and cloud services using Node.js, Express and PostgreSQL.",
-  },
-  {
-    title: "UI/UX Designer",
-    department: "Design",
-    type: "Full Time",
-    location: "Satara",
-    experience: "1-2 Years",
-    description:
-      "Design modern, user-friendly interfaces and create engaging digital experiences.",
-  },
-  {
-    title: "Digital Marketing Executive",
+    title: "Digital Marketing Intern (Paid)",
     department: "Marketing",
-    type: "Full Time",
+    type: "Internship · Paid",
     location: "Satara",
-    experience: "1-2 Years",
+    experience: "Freshers welcome",
+    openings: 1,
     description:
-      "Manage SEO, social media campaigns, branding and digital marketing initiatives.",
+      "Help run SEO, social media and Google Business Profile work for Shree Tech and our clients, and learn digital marketing on real campaigns.",
+    requirements: [
+      "Good written communication",
+      "Interest in social media, SEO and content",
+      "Willing to learn and take ownership",
+    ],
   },
   {
-    title: "Software Intern",
-    department: "Internship",
-    type: "Internship",
+    title: "Digital Marketing Intern (Unpaid)",
+    department: "Marketing",
+    type: "Internship · Unpaid (learning-based)",
     location: "Satara",
-    experience: "Freshers",
+    experience: "Students & freshers",
+    openings: 1,
     description:
-      "Work alongside experienced developers on live products and gain practical industry experience.",
+      "A learning-focused internship where you work alongside our marketing team on live campaigns and build a portfolio you can show employers.",
+    requirements: [
+      "Good written communication",
+      "Interest in social media, SEO and content",
+      "Can commit regular hours",
+    ],
   },
   {
-    title: "Business Development Executive",
+    title: "Software Development Intern (Paid)",
+    department: "Engineering",
+    type: "Internship · Paid",
+    location: "Satara",
+    experience: "Freshers welcome",
+    openings: 1,
+    description:
+      "Work with our developers on live products and client projects using modern web technologies and gain practical industry experience.",
+    requirements: [
+      "Basics of web development or programming",
+      "Strong problem-solving and learning attitude",
+      "Projects or GitHub work is a plus",
+    ],
+  },
+  {
+    title: "Software Development Intern (Unpaid)",
+    department: "Engineering",
+    type: "Internship · Unpaid (learning-based)",
+    location: "Satara",
+    experience: "Students & freshers",
+    openings: 1,
+    description:
+      "A learning-focused internship where you build real features alongside experienced developers and gain hands-on project experience.",
+    requirements: [
+      "Basics of web development or programming",
+      "Eager to learn and receive feedback",
+      "Can commit regular hours",
+    ],
+  },
+  {
+    title: "IT Sales Intern (3 Months)",
     department: "Sales",
-    type: "Full Time",
+    type: "3-Month Internship · Full-time role on performance",
     location: "Satara",
-    experience: "0-2 Years",
+    experience: "Freshers & experienced",
+    openings: 4,
     description:
-      "Connect with businesses, understand client requirements and help grow our customer base.",
+      "Connect with businesses, present our software and services, and help grow our customer base. If your performance meets expectations after 3 months, you move into a full-time role.",
+    requirements: [
+      "Fluent communication in English, Hindi and Marathi",
+      "Confident, presentable and persuasive",
+      "Target-driven with a customer-first attitude",
+    ],
   },
 ];
+
+const jobPostingsJsonLd = positions.map((job) => ({
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  title: job.title,
+  description: `${job.description} Requirements: ${job.requirements.join("; ")}.`,
+  datePosted: "2026-11-24",
+  employmentType: "INTERN",
+  hiringOrganization: {
+    "@type": "Organization",
+    name: "Shree Tech Softwares Pvt. Ltd.",
+    sameAs: "https://shreetech.in",
+    logo: "https://shreetech.in/logo.png",
+  },
+  jobLocation: {
+    "@type": "Place",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Satara",
+      addressRegion: "Maharashtra",
+      postalCode: "415004",
+      addressCountry: "IN",
+    },
+  },
+}));
 
 export default function OpenPositions() {
   return (
@@ -70,6 +121,8 @@ export default function OpenPositions() {
       id="open-positions"
       className="relative overflow-hidden bg-slate-50 py-24"
     >
+      <JsonLd data={jobPostingsJsonLd} />
+
       {/* Background */}
 
       <div className="absolute -left-56 top-0 h-[500px] w-[500px] rounded-full bg-blue-100/50 blur-[180px]" />
@@ -86,7 +139,7 @@ export default function OpenPositions() {
             OPEN POSITIONS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Find Your
             <span className="text-[#2563EB]"> Next Opportunity</span>
           </h2>
@@ -139,6 +192,15 @@ export default function OpenPositions() {
                 {job.description}
               </p>
 
+              <ul className="mt-6 space-y-2">
+                {job.requirements.map((req) => (
+                  <li key={req} className="flex items-start gap-3 text-slate-600">
+                    <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#2563EB]" aria-hidden="true" />
+                    {req}
+                  </li>
+                ))}
+              </ul>
+
               <div className="mt-8 space-y-3">
 
                 <div className="flex items-center gap-3 text-slate-600">
@@ -156,12 +218,17 @@ export default function OpenPositions() {
                   {job.experience}
                 </div>
 
+                <div className="flex items-center gap-3 text-slate-600">
+                  <Users className="h-5 w-5 text-[#2563EB]" />
+                  {job.openings} {job.openings === 1 ? "opening" : "openings"}
+                </div>
+
               </div>
 
               <div className="mt-8 border-t border-slate-100 pt-6">
 
-                <Link
-                  href="/contact"
+                <a
+                  href={`mailto:${APPLY_EMAIL}?subject=${encodeURIComponent("Application: " + job.title)}`}
                   className="
                     inline-flex
                     items-center
@@ -179,7 +246,7 @@ export default function OpenPositions() {
 
                   <ArrowRight className="ml-2 h-5 w-5" />
 
-                </Link>
+                </a>
 
               </div>
 

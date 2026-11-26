@@ -59,7 +59,7 @@ export default function CareersCTA() {
 
           {/* Heading */}
 
-          <h2 className="mt-8 text-5xl font-black leading-tight text-white lg:text-6xl">
+          <h2 className="mt-8 text-3xl sm:text-5xl font-black leading-tight text-white lg:text-6xl">
 
             Build The Future
 
@@ -135,7 +135,7 @@ export default function CareersCTA() {
             </Link>
 
             <a
-              href="mailto:careers@shreegroup.io"
+              href="mailto:sumit@shreegroup.io"
               className="
                 inline-flex
                 h-16
@@ -156,7 +156,7 @@ export default function CareersCTA() {
 
               <Mail className="mr-3 h-5 w-5" />
 
-              careers@shreegroup.io
+              sumit@shreegroup.io
 
             </a>
 
@@ -185,7 +185,7 @@ export default function CareersCTA() {
             </p>
 
             <a
-              href="mailto:careers@shreegroup.io"
+              href="mailto:sumit@shreegroup.io"
               className="
                 mt-8
                 inline-flex

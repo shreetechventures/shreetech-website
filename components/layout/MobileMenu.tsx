@@ -1,46 +1,64 @@
 "use client";
 
 import Link from "next/link";
-import { Menu } from "lucide-react";
+import { Menu, Phone } from "lucide-react";
 
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-
+import {
+  Sheet,
+  SheetClose,
+  SheetContent,
+  SheetDescription,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
-import { navigation } from "@/config/navigation";
+
+import { MobileNavLinks } from "./NavLinks";
+
+import { siteConfig } from "@/config/site";
 
 export default function MobileMenu() {
   return (
     <Sheet>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" className="lg:hidden">
+        <Button
+          variant="ghost"
+          size="icon"
+          className="size-11 lg:hidden"
+          aria-label="Open menu"
+        >
           <Menu className="h-6 w-6" />
         </Button>
       </SheetTrigger>
 
-      <SheetContent side="right" className="w-[320px]">
-        <nav className="mt-10 flex flex-col gap-6">
-          {/* {navigation.map((item) => (
-            <Link
-              key={item.title}
-              href={item.href}
-              className="text-lg font-medium transition hover:text-blue-600"
-            >
-              {item.title}
-            </Link>
-          ))} */}
+      <SheetContent side="right" className="w-[min(88vw,340px)] overflow-y-auto">
+        <SheetTitle className="sr-only">Site navigation</SheetTitle>
+        <SheetDescription className="sr-only">
+          Browse the Shree Tech website
+        </SheetDescription>
 
-          {navigation.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="text-lg font-medium transition hover:text-blue-600"
-            >
-              {item.label}
-            </Link>
-          ))}
+        <MobileNavLinks />
 
-          <Button className="mt-6 w-full">Let&apos;s Discuss Your Goals</Button>
-        </nav>
+        <div className="mt-6 space-y-3 px-4 pb-6">
+          <SheetClose asChild>
+            <Button asChild className="h-12 w-full rounded-full">
+              <Link href="/contact?source=mobile-menu&intent=consultation">
+                Let&apos;s Discuss Your Goals
+              </Link>
+            </Button>
+          </SheetClose>
+
+          <Button
+            asChild
+            variant="outline"
+            className="h-12 w-full rounded-full"
+          >
+            <a href={`tel:${siteConfig.phone}`}>
+              <Phone className="h-4 w-4" aria-hidden="true" />
+              {siteConfig.phoneDisplay}
+            </a>
+          </Button>
+        </div>
       </SheetContent>
     </Sheet>
   );

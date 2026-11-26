@@ -10,7 +10,7 @@
 // to-blue-50/40"
 //     >
 //       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-//         <div className="grid min-h-[calc(100vh-130px)] items-center gap-20 py-24 lg:grid-cols-2">
+//         <div className="grid min-h-[calc(100vh-130px)] items-center gap-10 lg:gap-8 py-24 lg:grid-cols-2">
 //           <HeroContent />
 
 //           <HeroDiagram />
@@ -62,13 +62,14 @@ export default function Hero() {
             grid
             min-h-[calc(100vh-88px)]
             items-center
-            gap-20
+            gap-10 lg:gap-8
             py-20
-lg:grid-cols-[1.15fr_0.85fr]          "
+lg:grid-cols-[1fr_1fr]          "
         >
           <HeroContent />
 
-<div className="hidden items-center justify-end lg:flex">            <HeroDiagram />
+<div className="hidden min-w-0 items-center justify-center lg:flex">
+            <HeroDiagram />
           </div>
         </div>
 

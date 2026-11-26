@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 import {
   Building2,
   MapPin,
@@ -11,8 +12,8 @@ const offices = [
     title: "Head Office",
     city: "Kodoli, Satara",
     address:
-      "Shree Tech Pvt. Ltd.\nKodoli, Satara,\nMaharashtra - 415004",
-    timing: "Mon - Sat | 10:00 AM - 7:00 PM",
+      "Shree Tech Softwares Pvt. Ltd.\nP 122, New MIDC, Kodoli,\nSatara, Maharashtra - 415004",
+    timing: `${siteConfig.hours.daysShort} | ${siteConfig.hours.time}`,
     map: "https://maps.google.com",
     primary: true,
   },
@@ -41,7 +42,7 @@ export default function OfficeSection() {
             OUR OFFICES
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Visit
             <span className="text-[#2563EB]"> Shree Tech</span>
           </h2>

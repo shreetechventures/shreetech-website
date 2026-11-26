@@ -116,7 +116,7 @@ export default function ServicesGrid() {
             WHAT WE OFFER
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Complete Technology
             <span className="text-[#2563EB]"> Services</span>
           </h2>

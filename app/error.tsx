@@ -15,9 +15,9 @@ export default function Error({
   }, [error]);
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-white px-6">
+    <div className="flex min-h-screen items-center justify-center bg-white px-6">
       <div className="max-w-xl text-center">
-        <h1 className="text-5xl font-black text-[#2563EB]">
+        <h1 className="text-3xl sm:text-5xl font-black text-[#2563EB]">
           Something went wrong
         </h1>
 
@@ -41,6 +41,6 @@ export default function Error({
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

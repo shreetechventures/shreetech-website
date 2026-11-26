@@ -14,9 +14,9 @@ const roadmap = [
     products: [
       "Smart Digital Business Card",
       "Smart Review System",
-      "Mini Website",
-      "HRMS",
-      "360 CRM",
+      "Sahyog HRMS",
+      "360CRM",
+      "ChatLynk",
     ],
   },
   {
@@ -65,7 +65,7 @@ export default function ProductRoadmap() {
             PRODUCT ROADMAP
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Building The Future
             <span className="text-[#2563EB]"> Step By Step</span>
           </h2>
@@ -173,7 +173,7 @@ export default function ProductRoadmap() {
 
           <Rocket className="mx-auto h-14 w-14" />
 
-          <h3 className="mt-6 text-4xl font-black">
+          <h3 className="mt-6 text-2xl sm:text-4xl font-black">
             The Journey Has Just Begun
           </h3>
 

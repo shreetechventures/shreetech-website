@@ -58,7 +58,7 @@ export default function CareersHero() {
 
             </div>
 
-            <h1 className="mt-8 text-5xl font-black leading-tight tracking-tight text-slate-900 lg:text-6xl">
+            <h1 className="mt-8 text-3xl sm:text-5xl font-black leading-tight tracking-tight text-slate-900 lg:text-6xl">
 
               Build Your Career
 

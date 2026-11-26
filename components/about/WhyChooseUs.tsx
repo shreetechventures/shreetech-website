@@ -70,7 +70,7 @@ export default function WhyChooseUs() {
             WHY BUSINESSES CHOOSE US
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             More Than A Software Company
           </h2>
 
@@ -161,7 +161,7 @@ export default function WhyChooseUs() {
 
             <div>
 
-              <h3 className="text-5xl font-black">
+              <h3 className="text-3xl sm:text-5xl font-black">
                 50+
               </h3>
 
@@ -173,7 +173,7 @@ export default function WhyChooseUs() {
 
             <div>
 
-              <h3 className="text-5xl font-black">
+              <h3 className="text-3xl sm:text-5xl font-black">
                 15+
               </h3>
 
@@ -185,7 +185,7 @@ export default function WhyChooseUs() {
 
             <div>
 
-              <h3 className="text-5xl font-black">
+              <h3 className="text-3xl sm:text-5xl font-black">
                 100%
               </h3>
 
@@ -197,7 +197,7 @@ export default function WhyChooseUs() {
 
             <div>
 
-              <h3 className="text-5xl font-black">
+              <h3 className="text-3xl sm:text-5xl font-black">
                 24×7
               </h3>
 

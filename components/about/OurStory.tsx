@@ -19,14 +19,14 @@ const principles = [
     icon: Lightbulb,
     title: "Build What Matters",
     description:
-      "We don&apos;t build unnecessary features. Every solution is designed to create measurable business value.",
+      "We don't build unnecessary features. Every solution is designed to create measurable business value.",
   },
   {
     number: "03",
     icon: Handshake,
     title: "Long-Term Partnership",
     description:
-      "Our relationship doesn&apos;t end after launch. We continue supporting your growth journey.",
+      "Our relationship doesn't end after launch. We continue supporting your growth journey.",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function OurStory() {
               WHY SHREE TECH
             </span>
 
-            <h2 className="mt-6 text-4xl font-black leading-tight text-slate-900 lg:text-5xl">
+            <h2 className="mt-6 text-2xl sm:text-4xl font-black leading-tight text-slate-900 lg:text-5xl">
 
               We Start With
 

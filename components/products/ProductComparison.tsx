@@ -1,10 +1,10 @@
 import {
   CheckCircle2,
   CreditCard,
-  Globe,
   Star,
   Users,
   Briefcase,
+  MessageCircle,
 } from "lucide-react";
 
 const products = [
@@ -15,7 +15,7 @@ const products = [
     features: [
       true,
       true,
-      true,
+      false,
       false,
       false,
     ],
@@ -27,39 +27,39 @@ const products = [
     features: [
       false,
       true,
-      true,
       false,
-      false,
-    ],
-  },
-  {
-    icon: Globe,
-    name: "Mini Website",
-    bestFor: "Small Businesses",
-    features: [
-      true,
-      false,
-      true,
       false,
       false,
     ],
   },
   {
     icon: Users,
-    name: "HRMS",
+    name: "Sahyog HRMS",
     bestFor: "Employee Management",
     features: [
       false,
       false,
-      false,
       true,
+      false,
       false,
     ],
   },
   {
     icon: Briefcase,
-    name: "360 CRM",
+    name: "360CRM",
     bestFor: "Sales & Customer Management",
+    features: [
+      false,
+      false,
+      false,
+      true,
+      true,
+    ],
+  },
+  {
+    icon: MessageCircle,
+    name: "ChatLynk",
+    bestFor: "Marketing & Customer Messaging",
     features: [
       false,
       false,
@@ -73,9 +73,9 @@ const products = [
 const comparison = [
   "Digital Identity",
   "Online Reputation",
-  "Business Website",
   "Employee Management",
   "Sales CRM",
+  "WhatsApp Messaging",
 ];
 
 export default function ProductComparison() {
@@ -98,7 +98,7 @@ export default function ProductComparison() {
             PRODUCT COMPARISON
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             Which Product
 

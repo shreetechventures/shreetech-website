@@ -19,7 +19,7 @@ const projects = [
     websiteLabel: "thesmartcard.in",
 
     description:
-      "A complete digital networking platform featuring NFC business cards, QR sharing, mini websites, lead capture and business analytics.",
+      "A complete digital networking platform featuring NFC business cards, QR sharing, lead capture and business analytics.",
 
     technologies: [
       "Next.js",
@@ -91,7 +91,7 @@ const projects = [
 },
 
   {
-    title: "HRMS",
+    title: "Sahyog HRMS",
     status: "Live",
     icon: Users,
     color: "from-[#0EA5E9] to-[#2563EB]",
@@ -165,7 +165,7 @@ export default function FeaturedProjects() {
             OUR PRODUCTS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Business Platforms
             <span className="text-[#2563EB]"> We&apos;ve Built</span>
           </h2>

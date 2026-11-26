@@ -11,7 +11,7 @@ export default function CaseStudiesCTA() {
 
         <Rocket className="mx-auto h-14 w-14" />
 
-        <h2 className="mt-8 text-5xl font-black">
+        <h2 className="mt-8 text-3xl sm:text-5xl font-black">
 
           Ready To Build
           <br />

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 import {
   Phone,
   Mail,
@@ -7,25 +8,47 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-const contactItems = [
+interface ContactLine {
+  label: string;
+  href: string;
+}
+
+interface ContactItem {
+  icon: typeof Phone;
+  title: string;
+  value?: string;
+  /** Several clickable lines (e.g. two phone numbers). */
+  lines?: ContactLine[];
+  description: string;
+  href?: string;
+  showButton?: boolean;
+}
+
+const { hours } = siteConfig;
+
+const contactItems: ContactItem[] = [
   {
     icon: Phone,
     title: "Call Us",
-    value: "+91 75880 57425",
-    description: "Mon - Sat | 10:00 AM - 7:00 PM",
-    href: "tel:+917588057425",
+    lines: siteConfig.phones.map((phone) => ({
+      label: phone.display,
+      href: `tel:${phone.tel}`,
+    })),
+    description: `${hours.daysShort} | ${hours.time}`,
   },
   {
     icon: Mail,
     title: "Email Us",
-    value: "sales.it@shreegroup.io",
-    description: "We&apos;ll reply within 24 hours",
-    href: "mailto:sales.it@shreegroup.io",
+    lines: siteConfig.emails.map((email) => ({
+      label: email,
+      href: `mailto:${email}`,
+    })),
+    description: "We'll reply within 24 hours",
   },
   {
     icon: MapPin,
     title: "Visit Office",
-    value: "Kodoli, Satara",
+    value: "P 122, New MIDC, Kodoli, Satara",
     description: "Maharashtra - 415004",
     href: "https://maps.google.com/?q=Kodoli,Satara,Maharashtra",
     showButton: true,
@@ -33,8 +56,8 @@ const contactItems = [
   {
     icon: Clock3,
     title: "Business Hours",
-    value: "Monday - Saturday",
-    description: "10:00 AM - 7:00 PM",
+    value: hours.days,
+    description: hours.time,
   },
 ];
 
@@ -47,7 +70,7 @@ export default function ContactInfo() {
             Contact Information
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             We&apos;re Always Ready
             <span className="text-[#2563EB]"> To Help</span>
           </h2>
@@ -100,9 +123,23 @@ export default function ContactInfo() {
                   {item.title}
                 </h3>
 
-                <p className="mt-4 break-words text-lg font-semibold text-[#2563EB]">
-                  {item.value}
-                </p>
+                {item.lines ? (
+                  <div className="mt-4 space-y-1">
+                    {item.lines.map((line) => (
+                      <a
+                        key={line.href}
+                        href={line.href}
+                        className="block break-words text-lg font-semibold text-[#2563EB] hover:text-[#0D1B5E]"
+                      >
+                        {line.label}
+                      </a>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="mt-4 break-words text-lg font-semibold text-[#2563EB]">
+                    {item.value}
+                  </p>
+                )}
 
                 <p className="mt-2 leading-7 text-slate-500">
                   {item.description}

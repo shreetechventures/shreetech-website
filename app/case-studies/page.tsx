@@ -1,5 +1,3 @@
-import type { Metadata } from "next";
-
 import {
   CaseStudiesHero,
   FeaturedCaseStudies,
@@ -9,21 +7,21 @@ import {
   WhyChooseShreeTech,
   CaseStudiesCTA,
 } from "@/components/case-studies";
+import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 
-import Footer from "@/components/footer";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Case Studies | Shree Tech Pvt. Ltd.",
+export const metadata = buildMetadata({
+  title: "Case Studies – Software Solutions We Build",
   description:
-    "Explore how Shree Tech Pvt. Ltd. builds innovative software solutions including Smart Digital Business Cards, Smart Review System, HRMS, 360 CRM and AI-powered business applications.",
-  alternates: {
-    canonical: "/case-studies",
-  },
-};
+    "How Shree Tech builds smart digital business cards, review systems, HRMS, 360 CRM and AI-powered business applications for growing companies.",
+  path: "/case-studies",
+});
 
 export default function CaseStudiesPage() {
   return (
     <>
+      <BreadcrumbSchema items={[{ name: "Case Studies", path: "/case-studies" }]} />
       <CaseStudiesHero />
 
       <FeaturedCaseStudies />
@@ -37,8 +35,6 @@ export default function CaseStudiesPage() {
       <WhyChooseShreeTech />
 
       <CaseStudiesCTA />
-
-      <Footer />
     </>
   );
 }

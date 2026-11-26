@@ -36,7 +36,7 @@ const reasons = [
     icon: Handshake,
     title: "Long-Term Partnership",
     description:
-      "Our relationship doesn&apos;t end after deployment. We continue supporting, improving and expanding your solution.",
+      "Our relationship doesn't end after deployment. We continue supporting, improving and expanding your solution.",
   },
   {
     icon: Headphones,
@@ -62,7 +62,7 @@ export default function WhyChooseShreeTech() {
             WHY SHREE TECH
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             Why Businesses
             <span className="text-[#2563EB]"> Choose Us</span>

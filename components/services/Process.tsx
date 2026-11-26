@@ -74,7 +74,7 @@ export default function Process() {
             OUR PROCESS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             From Idea To
             <span className="text-[#2563EB]"> Successful Launch</span>
           </h2>

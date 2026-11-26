@@ -17,7 +17,7 @@ const cards = [
     icon: Eye,
     title: "Our Vision",
     description:
-      "To become India&apos;s most trusted technology partner, helping businesses of every size embrace digital innovation with confidence.",
+      "To become India's most trusted technology partner, helping businesses of every size embrace digital innovation with confidence.",
     color: "from-[#0D1B5E] to-[#2563EB]",
   },
 ];
@@ -51,7 +51,7 @@ export default function MissionVision() {
             OUR PURPOSE
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             Mission &
             <span className="text-[#2563EB]"> Vision</span>
           </h2>

@@ -75,7 +75,7 @@ export default function ResultsSection() {
             BUSINESS RESULTS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             Technology That
             <span className="text-[#2563EB]"> Creates Impact</span>
@@ -155,7 +155,7 @@ export default function ResultsSection() {
 
             <div>
 
-              <h3 className="text-4xl font-black">
+              <h3 className="text-2xl sm:text-4xl font-black">
 
                 Every Project Is Built For Long-Term Success
 

@@ -26,7 +26,7 @@ const steps = [
     title: "Technical Evaluation",
     icon: Code2,
     description:
-      "Depending on the role, we&apos;ll assess your technical skills through discussions or practical assignments.",
+      "Depending on the role, we'll assess your technical skills through discussions or practical assignments.",
   },
   {
     number: "04",
@@ -40,7 +40,7 @@ const steps = [
     title: "Welcome Aboard",
     icon: BadgeCheck,
     description:
-      "Once selected, you&apos;ll begin your journey with onboarding, mentorship and exciting projects.",
+      "Once selected, you'll begin your journey with onboarding, mentorship and exciting projects.",
   },
 ];
 
@@ -64,7 +64,7 @@ export default function HiringProcess() {
             HIRING PROCESS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             A Simple &
             <span className="text-[#2563EB]"> Transparent Process</span>
@@ -151,7 +151,7 @@ export default function HiringProcess() {
 
         <div className="mt-24 rounded-[36px] bg-gradient-to-r from-[#0D1B5E] via-[#1D4ED8] to-[#2563EB] p-12 text-center text-white shadow-2xl">
 
-          <h3 className="text-4xl font-black">
+          <h3 className="text-2xl sm:text-4xl font-black">
             We Hire For Potential, Not Just Experience
           </h3>
 

@@ -1,168 +1,58 @@
-// import type { Metadata } from "next";
-// import { Inter, Manrope } from "next/font/google";
-// import AnnouncementBar from "@/components/layout/AnnouncementBar";
-// import Navbar from "@/components/layout/Navbar";
-// import "./globals.css";
-
-// const inter = Inter({
-//   subsets: ["latin"],
-//   variable: "--font-inter",
-// });
-
-// const manrope = Manrope({
-//   subsets: ["latin"],
-//   variable: "--font-manrope",
-// });
-
-// // export const metadata: Metadata = {
-// //   title: "Shree Tech Pvt. Ltd.",
-// //   description: "Technology Partner for Growing Businesses.",
-// // };
-
-// export const metadata: Metadata = {
-//   metadataBase: new URL("https://shreetech.in"),
-
-//   title: {
-//     default: "Shree Tech Pvt. Ltd. | Software Development Company",
-//     template: "%s | Shree Tech Pvt. Ltd.",
-//   },
-
-//   description:
-//     "Shree Tech Pvt. Ltd. builds websites, custom software, AI automation, HRMS, mobile applications and digital marketing solutions for businesses across India.",
-
-//   keywords: [
-//     "Shree Tech",
-//     "Shree Tech Pvt Ltd",
-//     "Software Development",
-//     "Website Development",
-//     "Web Development Company",
-//     "Custom Software",
-//     "HRMS",
-//     "CRM",
-//     "AI Automation",
-//     "Digital Marketing",
-//     "Mobile App Development",
-//     "Satara IT Company",
-//     "Maharashtra Software Company",
-//   ],
-
-//   authors: [
-//     {
-//       name: "Shree Tech Pvt. Ltd.",
-//     },
-//   ],
-
-//   creator: "Shree Tech Pvt. Ltd.",
-
-//   publisher: "Shree Tech Pvt. Ltd.",
-
-//   robots: {
-//     index: true,
-//     follow: true,
-//   },
-
-//   alternates: {
-//     canonical: "https://shreetech.in",
-//   },
-
-//   openGraph: {
-//     type: "website",
-//     locale: "en_IN",
-//     url: "https://shreetech.in",
-//     title: "Shree Tech Pvt. Ltd.",
-//     description:
-//       "Helping businesses grow with websites, software, AI automation, HRMS and digital marketing.",
-
-//     siteName: "Shree Tech Pvt. Ltd.",
-
-//     images: [
-//       {
-//         url: "/logo.png",
-//         width: 1200,
-//         height: 630,
-//         alt: "Shree Tech Pvt. Ltd.",
-//       },
-//     ],
-//   },
-
-//   twitter: {
-//     card: "summary_large_image",
-//     title: "Shree Tech Pvt. Ltd.",
-//     description:
-//       "Technology Partner for Growing Businesses.",
-
-//     images: ["/logo.png"],
-//   },
-
-//   icons: {
-//     icon: "/logo.png",
-//     shortcut: "/logo.png",
-//     apple: "/logo.png",
-//   },
-// };
-
-// export default function RootLayout({
-  
-//   children,
-// }: Readonly<{
-//   children: React.ReactNode;
-// }>) {
-//   return (
-//     <html lang="en">
-//       <body className={`${inter.variable} ${manrope.variable}`}>
-//           <AnnouncementBar />
-//             <Navbar />
-
-//         {children}
-//       </body>
-//     </html>
-//   );
-// }
-
-
-
-
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Manrope } from "next/font/google";
 
 import AnnouncementBar from "@/components/layout/AnnouncementBar";
 import Navbar from "@/components/layout/Navbar";
+import WhatsAppButton from "@/components/layout/WhatsAppButton";
+import Footer from "@/components/footer";
 import OrganizationSchema from "@/components/seo/OrganizationSchema";
+
+import { seo } from "@/config/seo";
+import { siteConfig } from "@/config/site";
+import { ogImage } from "@/lib/seo";
+
 import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
 });
 
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
+  display: "swap",
 });
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#2563EB",
+};
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://shreetech.in"),
+  metadataBase: new URL(siteConfig.url),
 
   title: {
-    default:
-      "Shree Tech | Software Development, ERP, CRM & Digital Solutions",
-    template: "%s | Shree Tech",
+    default: seo.defaultTitle,
+    template: seo.titleTemplate,
   },
 
-  description:
-    "Shree Tech is a software development company in Maharashtra providing custom software, ERP, CRM, HRMS, website development, mobile apps, AI automation and digital solutions for businesses across India.",
+  description: seo.description,
+  keywords: seo.keywords,
+  applicationName: siteConfig.shortName,
 
-  applicationName: "Shree Tech",
+  authors: [{ name: siteConfig.name, url: siteConfig.url }],
+  creator: siteConfig.name,
+  publisher: siteConfig.name,
 
-  authors: [
-    {
-      name: "Shree Tech Pvt. Ltd.",
-      url: "https://shreetech.in",
-    },
-  ],
+  alternates: {
+    canonical: siteConfig.url,
+  },
 
-  creator: "Shree Tech Pvt. Ltd.",
-  publisher: "Shree Tech Pvt. Ltd.",
+  // Stops phones from turning random numbers into links; real ones are marked up.
+  formatDetection: { telephone: false, email: false, address: false },
 
   robots: {
     index: true,
@@ -178,43 +68,22 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    locale: "en_IN",
-    url: "https://shreetech.in",
-    siteName: "Shree Tech Pvt. Ltd.",
-
-    title:
-      "Shree Tech | Software Development, ERP, CRM & Digital Solutions",
-
-    description:
-      "Custom software, ERP, CRM, HRMS, websites, mobile apps, AI automation and digital solutions for growing businesses.",
-
-    images: [
-      {
-        url: "/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Shree Tech Pvt. Ltd.",
-      },
-    ],
+    locale: siteConfig.locale,
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    title: seo.defaultTitle,
+    description: seo.description,
+    images: [ogImage],
   },
 
   twitter: {
     card: "summary_large_image",
-
-    title:
-      "Shree Tech | Software Development, ERP, CRM & Digital Solutions",
-
-    description:
-      "Custom software, ERP, CRM, HRMS, websites and digital solutions for growing businesses.",
-
-    images: ["/logo.png"],
+    title: seo.defaultTitle,
+    description: seo.description,
+    images: [ogImage.url],
   },
 
-  icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
-  },
+  category: "technology",
 };
 
 export default function RootLayout({
@@ -223,14 +92,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-IN">
-      <body className={`${inter.variable} ${manrope.variable}`}>
-          <OrganizationSchema />
+    <html lang="en-IN" className={`${inter.variable} ${manrope.variable}`}>
+      <body>
+        <OrganizationSchema />
+
+        <a href="#main-content" className="skip-link">
+          Skip to main content
+        </a>
 
         <AnnouncementBar />
         <Navbar />
 
-        {children}
+        <main id="main-content">{children}</main>
+
+        <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );

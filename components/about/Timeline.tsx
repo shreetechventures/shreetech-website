@@ -68,7 +68,7 @@ export default function Timeline() {
             OUR PROCESS
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
             A Better Way To
             <span className="text-[#2563EB]"> Build Technology</span>
           </h2>

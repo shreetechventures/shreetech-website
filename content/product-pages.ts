@@ -7,6 +7,8 @@ export interface ProductPage {
   description: string;
   metaDescription: string;
   externalUrl?: string;
+  /** "service" pages use Service schema instead of SoftwareApplication. */
+  kind?: "product" | "service";
 
   features: string[];
   benefits: string[];
@@ -23,42 +25,44 @@ export const productPages: ProductPage[] = [
   {
     slug: "hrms",
 
-    name: "Shree HRMS",
+    name: "Sahyog HRMS",
 
-    eyebrow: "Human Resource Management Software",
+    eyebrow: "HR, Attendance & Payroll Software",
 
     title:
-      "HRMS Software for Attendance, Leave, Payroll & Employee Management",
+      "HR, Attendance & Payroll Software Built for Indian Payroll & Labour Laws",
 
     metaTitle:
-      "HRMS Software for Businesses in India",
+      "Sahyog HRMS – HR, Attendance & Payroll Software",
 
     description:
-      "Shree HRMS is an enterprise HR management platform designed to simplify employee management, attendance, leave, payroll and workforce reporting from one centralized system.",
+      "Sahyog HRMS brings attendance from biometric machines, mobile phones and a face kiosk into payroll with PF, ESI, PT and TDS, and puts payslips on every employee's phone.",
 
     metaDescription:
-      "Shree HRMS helps businesses manage employees, attendance, leave, payroll and HR reporting from one centralized HRMS platform.",
+      "Sahyog HRMS: HR, attendance and payroll software for Indian companies with PF, ESI, PT, LWF, TDS, biometric and GPS attendance.",
 
-    externalUrl: "http://hrms.business/",
+    externalUrl: "https://hrms.business/",
 
     features: [
       "Employee Management",
-      "Attendance Management",
+      "Biometric Attendance",
+      "Mobile App with GPS Attendance",
+      "Face Attendance Kiosk",
       "Leave Management",
-      "Payroll Management",
-      "HR Reports",
-      "Employee Records",
-      "Role-Based Access",
-      "Workforce Analytics",
+      "Payroll Processing",
+      "PF, ESI, PT, LWF & TDS",
+      "Payslips on Mobile & Email",
+      "Exit & Full-and-Final Settlement",
+      "Reports & Analytics",
     ],
 
     benefits: [
-      "Reduce manual HR administration",
-      "Centralize employee information",
-      "Simplify attendance and leave tracking",
-      "Improve payroll accuracy",
-      "Access real-time HR reports",
-      "Improve workforce visibility",
+      "Attendance from biometric machines, phones and face kiosks lands in one register",
+      "Payroll with PF, ESI, Professional Tax, LWF and TDS built in",
+      "Payslips reach every employee's phone as soon as payroll is done",
+      "Employees use a mobile app in English, Marathi or Hindi",
+      "One record per employee: job, bank, statutory IDs and documents",
+      "Clear reports on headcount, attendance, payroll cost and exits",
     ],
 
     industries: [
@@ -72,24 +76,24 @@ export const productPages: ProductPage[] = [
 
     faq: [
       {
-        question: "What is HRMS software?",
+        question: "Is Sahyog HRMS made for Indian payroll?",
         answer:
-          "HRMS software is a centralized system used to manage employee information, attendance, leave, payroll and other human resource operations.",
+          "Yes. Sahyog HRMS is built around Indian payroll and labour laws, with PF, ESI, Professional Tax, LWF and TDS handled in payroll.",
       },
       {
-        question: "Can Shree HRMS manage employee attendance?",
+        question: "How can employees mark attendance?",
         answer:
-          "Yes. Shree HRMS helps businesses manage employee attendance and maintain centralized attendance records.",
+          "Attendance can come from biometric machines, the mobile app with GPS, or a face-recognition kiosk, and every punch goes into one register that payroll reads directly.",
       },
       {
-        question: "Does Shree HRMS support leave management?",
+        question: "Do employees get payslips on their phones?",
         answer:
-          "Yes. Employees and HR teams can manage leave requests and maintain leave records through the HRMS platform.",
+          "Yes. Payslips are available in the employee app and by email as soon as payroll is completed. The app supports English, Marathi and Hindi.",
       },
       {
-        question: "Is HRMS suitable for small and medium businesses?",
+        question: "Does it cover leave, exits and HR letters?",
         answer:
-          "Yes. A centralized HRMS can help SMEs reduce manual HR work and improve visibility as their workforce grows.",
+          "Yes. It includes leave policies, balances and approvals, exit and full-and-final settlement, and offer, appointment, experience and relieving letters.",
       },
     ],
   },
@@ -99,40 +103,41 @@ export const productPages: ProductPage[] = [
 
     name: "360CRM",
 
-    eyebrow: "Customer Relationship Management",
+    eyebrow: "All-in-One CRM & Business Suite",
 
     title:
-      "CRM Software for Leads, Follow-Ups, Sales Pipeline & Customer Management",
+      "All-in-One CRM for Leads, Campaigns, Attendance & Team Management",
 
     metaTitle:
-      "CRM Software & Lead Management System in India",
+      "360CRM – All-in-One CRM & Business Suite in India",
 
     description:
-      "360CRM helps businesses organize leads, customer interactions, follow-ups and sales opportunities through one centralized CRM platform.",
+      "360CRM brings your leads, tasks, attendance, marketing and analytics into one platform, so your team can stop juggling tools and start growing the business.",
 
     metaDescription:
-      "360CRM helps businesses manage leads, follow-ups, customers and sales pipelines from one centralized CRM platform.",
+      "360CRM by Shree Tech: lead management, tasks, attendance, email, SMS and WhatsApp campaigns, team chat, invoices and live dashboards in one CRM platform.",
 
     externalUrl: "https://360crm.business/",
 
     features: [
       "Lead Management",
-      "Customer Management",
-      "Sales Pipeline",
-      "Follow-Up Management",
-      "Lead Status Tracking",
-      "Sales Activity Tracking",
-      "Reports",
-      "Analytics",
+      "Tasks & Todos",
+      "Attendance Tracking",
+      "Email Campaigns",
+      "SMS Campaigns",
+      "WhatsApp Campaigns",
+      "Team Chat",
+      "Invoices & Quotes",
+      "Reports & Dashboards",
     ],
 
     benefits: [
-      "Reduce missed sales follow-ups",
-      "Centralize customer information",
-      "Improve lead visibility",
-      "Track opportunities across the sales pipeline",
-      "Improve sales team accountability",
-      "Make better sales decisions using reports",
+      "Capture leads from web forms, WhatsApp, Facebook ads and manual entry in one pipeline",
+      "See who is online and working with login-based attendance",
+      "Run email, SMS and WhatsApp campaigns with delivery tracking",
+      "Live dashboards for revenue, targets, lead conversion and team performance",
+      "Replace several disconnected tools with one platform",
+      "Scales from 1 to 100+ users",
     ],
 
     industries: [
@@ -147,24 +152,44 @@ export const productPages: ProductPage[] = [
 
     faq: [
       {
-        question: "What is CRM software?",
+        question: "What is 360CRM?",
         answer:
-          "CRM software helps businesses organize leads, customers, conversations, sales activities and follow-ups in one centralized system.",
+          "360CRM is an all-in-one CRM and business suite that brings leads, tasks, attendance, marketing campaigns, team chat, invoices and reports into one platform.",
       },
       {
-        question: "Can 360CRM track leads?",
+        question: "Where can 360CRM capture leads from?",
         answer:
-          "Yes. 360CRM can be used to organize leads and track their progress through your sales process.",
+          "Leads can come in from web forms, WhatsApp, Facebook ads and manual entry into a single pipeline, so follow-ups don't get lost.",
       },
       {
-        question: "Can CRM help reduce missed follow-ups?",
+        question: "Can I run marketing campaigns from 360CRM?",
         answer:
-          "Yes. Centralizing lead information and follow-up activity makes it easier for sales teams to manage pending opportunities.",
+          "Yes. You can run email, SMS and WhatsApp campaigns with smart throttling and delivery tracking, and target the right leads.",
       },
       {
-        question: "Is 360CRM suitable for SMEs?",
+        question: "Is 360CRM suitable for small teams?",
         answer:
-          "Yes. 360CRM is designed to help growing businesses organize customer and sales activities without relying on scattered spreadsheets or manual records.",
+          "Yes. 360CRM is built for teams from 1 to 100+ users, so it can grow with your business.",
+      },
+      {
+        question: "Can 360CRM track team attendance?",
+        answer:
+          "Yes. 360CRM includes login-based attendance tracking, so you can see who is online and working alongside leads, tasks and reports.",
+      },
+      {
+        question: "Can I create invoices and quotes in 360CRM?",
+        answer:
+          "Yes. Invoices and quotes are part of the platform, so sales follow-ups and billing can stay in the same system as your leads.",
+      },
+      {
+        question: "Which businesses use a CRM like 360CRM?",
+        answer:
+          "360CRM suits real estate, professional services, retail, manufacturing, education, startups and other growing businesses that need one place for leads, tasks and campaigns.",
+      },
+      {
+        question: "How can I try 360CRM or see a demo?",
+        answer:
+          "Contact Shree Tech Softwares in Satara through the contact page or WhatsApp to arrange a free demo, or visit 360crm.business to learn more.",
       },
     ],
   },
@@ -186,7 +211,7 @@ export const productPages: ProductPage[] = [
       "TheSmartCard enables professionals and businesses to share contact information digitally using QR and NFC while supporting lead capture, customer reviews and engagement analytics.",
 
     metaDescription:
-      "Create a smart digital business card with QR, NFC, lead capture, customer reviews and analytics using TheSmartCard.",
+      "Create a smart digital business card with QR, NFC, lead capture, customer reviews and analytics using TheSmartCard by Shree Tech Softwares, Satara.",
 
     externalUrl: "https://thesmartcard.in/",
 
@@ -197,8 +222,10 @@ export const productPages: ProductPage[] = [
       "Lead Capture",
       "Google Review Collection",
       "Contact Sharing",
-      "Analytics",
-      "Smart Profile",
+      "Growth Dashboard & Analytics",
+      "Customer Follow-up",
+      "WhatsApp Integration",
+      "Smart Business Profile",
     ],
 
     benefits: [
@@ -240,6 +267,31 @@ export const productPages: ProductPage[] = [
         answer:
           "Yes. The platform includes lead capture capabilities that help convert networking interactions into measurable business opportunities.",
       },
+      {
+        question: "Can I update my card without printing a new one?",
+        answer:
+          "Yes. Because the card is an online profile, you can change your details at any time and the same QR code or link keeps working.",
+      },
+      {
+        question: "Is TheSmartCard only for individuals?",
+        answer:
+          "No. It is built for professionals and for businesses that want a smart business profile with contact sharing, lead capture and review collection.",
+      },
+      {
+        question: "Can customers leave Google reviews through the card?",
+        answer:
+          "Yes. TheSmartCard includes Google review collection, so people you meet can be guided to your review page.",
+      },
+      {
+        question: "What does the analytics dashboard show?",
+        answer:
+          "The growth dashboard helps you measure engagement with your card, such as how people interact with your profile and the leads you capture.",
+      },
+      {
+        question: "How do I get started with TheSmartCard?",
+        answer:
+          "Contact Shree Tech Softwares in Satara by phone, WhatsApp or the contact page, or visit thesmartcard.in to see how it works.",
+      },
     ],
   },
 
@@ -260,7 +312,7 @@ export const productPages: ProductPage[] = [
       "Help customers easily reach your Google review page using QR-based review journeys while monitoring engagement through a centralized platform.",
 
     metaDescription:
-      "Improve customer review collection with QR-based Google review journeys, analytics and smart reputation management.",
+      "Collect more Google reviews with QR-based review journeys, engagement analytics and smart reputation management from Shree Tech Softwares, Satara.",
 
     externalUrl: "https://thesmartcard.in/",
 
@@ -300,6 +352,196 @@ export const productPages: ProductPage[] = [
         question: "Can businesses use the system for Google reviews?",
         answer:
           "Yes. The system can help businesses direct customers toward their Google review presence.",
+      },
+      {
+        question: "Who builds the Smart Review System?",
+        answer:
+          "The Smart Review System is built by Shree Tech Softwares in Satara, Maharashtra, as part of the TheSmartCard platform.",
+      },
+      {
+        question: "Which businesses benefit from QR review collection?",
+        answer:
+          "Restaurants, retail shops, hotels, clinics, salons and professional services benefit most, because customers can scan the code right after their visit.",
+      },
+      {
+        question: "Can I see how my review campaign is performing?",
+        answer:
+          "Yes. The dashboard and analytics show engagement with your review QR codes, so you can see how many customers are being guided to your review page.",
+      },
+      {
+        question: "How do I get a review QR code for my business?",
+        answer:
+          "Contact Shree Tech Softwares through the contact page or WhatsApp, or visit thesmartcard.in, and we will help you set up your review journey.",
+      },
+    ],
+  },
+
+  {
+    slug: "chatlynk",
+
+    name: "ChatLynk",
+
+    eyebrow: "WhatsApp Bulk Messaging & Automation",
+
+    title:
+      "WhatsApp Bulk Sender & Automation with ₹0 Per-Message Cost",
+
+    metaTitle:
+      "ChatLynk – WhatsApp Bulk Messaging & Automation",
+
+    description:
+      "ChatLynk is a WhatsApp bulk sender and automation platform for sending campaigns to thousands of contacts with send pacing, message variation, auto-responders and contact management, with no per-message cost.",
+
+    metaDescription:
+      "ChatLynk by Shree Tech: WhatsApp bulk messaging and automation with ₹0 per-message cost, campaigns, auto-responder and chatbot.",
+
+    externalUrl: "https://chatlynk.in/",
+
+    features: [
+      "WhatsApp Bulk Messaging",
+      "Send Pacing & Anti-Ban Delay Timer",
+      "Message Variation (Spintax)",
+      "Auto-Responder & Chatbot",
+      "Contact & Tag Management",
+      "Scheduled Campaigns",
+      "Multiple WhatsApp Accounts",
+      "Link & QR Generator",
+    ],
+
+    benefits: [
+      "Send targeted campaigns to thousands of contacts in one click",
+      "Unlimited messages with ₹0 per-message cost",
+      "Control send timing and vary your message text so campaigns look natural",
+      "Automate replies around the clock with keyword-triggered responses and chatbots",
+      "Import contacts by CSV, organise them with tags and blacklist unwanted numbers",
+      "Track campaign progress: sent, delivered, read and pending",
+    ],
+
+    industries: [
+      "Retail",
+      "Education & Coaching",
+      "Healthcare & Clinics",
+      "Salons & Wellness",
+      "Real Estate",
+      "Restaurants",
+      "Service Businesses",
+    ],
+
+    faq: [
+      {
+        question: "What is ChatLynk?",
+        answer:
+          "ChatLynk is a WhatsApp bulk sender and automation platform from Shree Tech for running campaigns, automating replies and managing contacts.",
+      },
+      {
+        question: "Is there a cost per message?",
+        answer:
+          "No. ChatLynk plans include unlimited messages with ₹0 per-message cost. Plans are subscription-based and start with a free trial. See chatlynk.in for current plans.",
+      },
+      {
+        question: "Can I automate replies to customers?",
+        answer:
+          "Yes. You can set keyword-triggered auto-responses, and higher plans add chatbots that respond to customers around the clock.",
+      },
+      {
+        question: "Can I import my contacts and organise them?",
+        answer:
+          "Yes. You can import contacts via CSV, organise them with custom tags and blacklist unwanted numbers.",
+      },
+      {
+        question: "Can I schedule WhatsApp campaigns in advance?",
+        answer:
+          "Yes. ChatLynk supports scheduled campaigns, so you can plan messages for the right time instead of sending everything at once.",
+      },
+      {
+        question: "Can I connect more than one WhatsApp account?",
+        answer:
+          "Yes. ChatLynk supports multiple WhatsApp accounts, which helps teams and businesses with more than one number.",
+      },
+      {
+        question: "How does ChatLynk help avoid sending too fast?",
+        answer:
+          "It includes send pacing and a delay timer so you control how quickly messages go out, and message variation so each message is not identical. No tool can guarantee how WhatsApp will treat an account, so follow WhatsApp's rules and message only people who expect to hear from you.",
+      },
+      {
+        question: "Can I track how my campaign performed?",
+        answer:
+          "Yes. You can follow campaign progress with sent, delivered, read and pending counts.",
+      },
+    ],
+  },
+
+  {
+    slug: "custom-development",
+
+    kind: "service",
+
+    name: "Custom Mobile App & Software Development",
+
+    eyebrow: "Custom Development Services",
+
+    title:
+      "Custom Mobile App & Software Development Built Around Your Business",
+
+    metaTitle:
+      "Custom Mobile App & Software Development in India",
+
+    description:
+      "Need something that off-the-shelf software can't do? Shree Tech designs and builds custom mobile apps, web applications and business software tailored to your workflows, and supports them after launch.",
+
+    metaDescription:
+      "Custom mobile apps and business software built in Satara, Maharashtra: Android, iOS, web platforms, ERP, CRM and integrations.",
+
+    features: [
+      "Android & iOS Mobile Apps",
+      "Custom Web Applications",
+      "ERP, CRM & HRMS Systems",
+      "WhatsApp & API Integrations",
+      "UI / UX Design",
+      "Cloud Deployment",
+      "Maintenance & Support",
+      "AI & Automation Features",
+    ],
+
+    benefits: [
+      "Software that matches how your business actually works",
+      "One team for design, development, launch and support",
+      "Scalable foundations that grow with your business",
+      "Integrations with the tools you already use",
+      "Clear scope and transparent quotation before we start",
+      "Ongoing improvements after go-live",
+    ],
+
+    industries: [
+      "Startups",
+      "Manufacturing",
+      "Retail & E-commerce",
+      "Healthcare",
+      "Education",
+      "Professional Services",
+      "SMEs",
+    ],
+
+    faq: [
+      {
+        question: "What kind of mobile apps and software can you build?",
+        answer:
+          "We build Android and iOS apps, web applications and business systems such as ERP, CRM and HRMS, designed around your requirements.",
+      },
+      {
+        question: "How does the process work?",
+        answer:
+          "We start by understanding your business and requirements, share a proposal and quotation, then design, develop, test and launch the solution, and continue to support it afterwards.",
+      },
+      {
+        question: "Can you add features or integrations to software I already use?",
+        answer:
+          "Yes. We can extend existing systems and connect them with tools such as WhatsApp messaging, payment gateways and other APIs.",
+      },
+      {
+        question: "How do I get a quotation?",
+        answer:
+          "Send us your requirements through the contact page or WhatsApp. After a short discussion, we'll share a transparent quotation.",
       },
     ],
   },
@@ -362,6 +604,26 @@ export const productPages: ProductPage[] = [
         question: "Does Shree Tech develop custom ERP solutions?",
         answer:
           "Yes. Shree Tech develops business software and ERP solutions based on operational requirements and business workflows.",
+      },
+      {
+        question: "What is Shree ERP?",
+        answer:
+          "Shree ERP is an ERP solution from Shree Tech Softwares that connects business processes, workflows, reports and operational information in one centralised platform.",
+      },
+      {
+        question: "Can the ERP be customised to my business?",
+        answer:
+          "Yes. The platform supports custom modules, workflow automation and role-based access, so it can be shaped around how your business actually works.",
+      },
+      {
+        question: "Can different team members see different information?",
+        answer:
+          "Yes. Role-based access lets you decide which people can see and change which parts of the system.",
+      },
+      {
+        question: "How do I get an ERP quotation?",
+        answer:
+          "Share your requirements through the contact page or WhatsApp. After a short discussion, Shree Tech Softwares in Satara will propose a solution and a transparent quotation.",
       },
     ],
   },

@@ -56,7 +56,7 @@ export default function ContactCTA() {
 
           {/* Heading */}
 
-          <h2 className="mx-auto mt-8 max-w-4xl text-4xl font-black leading-tight lg:text-6xl">
+          <h2 className="mx-auto mt-8 max-w-4xl text-2xl sm:text-4xl font-black leading-tight lg:text-6xl">
             Let&apos;s Build Something
             <br />
             Amazing Together
@@ -76,7 +76,7 @@ export default function ContactCTA() {
           <div className="mt-12 flex flex-wrap items-center justify-center gap-5">
 
             <Link
-              href="tel:+917588057425"
+              href="tel:+919185040789"
               className="
                 inline-flex
                 h-14

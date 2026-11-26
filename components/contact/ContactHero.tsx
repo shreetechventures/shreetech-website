@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 import {
   ArrowRight,
   Mail,
@@ -43,7 +44,7 @@ export default function ContactHero() {
               </span>
             </div>
 
-            <h1 className="mt-8 text-5xl font-black leading-tight tracking-tight text-slate-900 lg:text-6xl">
+            <h1 className="mt-8 text-3xl sm:text-5xl font-black leading-tight tracking-tight text-slate-900 lg:text-6xl">
               Let&apos;s Build
               <br />
               <span className="bg-gradient-to-r from-[#2563EB] to-[#0D1B5E] bg-clip-text text-transparent">
@@ -80,7 +81,7 @@ export default function ContactHero() {
               </Link>
 
               <Link
-                href="tel:+917588057425"
+                href="tel:+919185040789"
                 className="
                   inline-flex
                   h-14
@@ -117,12 +118,15 @@ export default function ContactHero() {
                     Call Us
                   </p>
 
-                  <Link
-                    href="tel:+917588057425"
-                    className="mt-1 inline-block font-medium text-[#2563EB] hover:text-[#0D1B5E]"
-                  >
-                    +91 75880 57425
-                  </Link>
+                  {siteConfig.phones.map((phone) => (
+                    <a
+                      key={phone.tel}
+                      href={`tel:${phone.tel}`}
+                      className="mt-1 block font-medium text-[#2563EB] hover:text-[#0D1B5E]"
+                    >
+                      {phone.display}
+                    </a>
+                  ))}
                 </div>
               </div>
 
@@ -136,12 +140,15 @@ export default function ContactHero() {
                     Email Us
                   </p>
 
-                  <Link
-                    href="mailto:sales.it@shreegroup.io"
-                    className="mt-1 inline-block font-medium text-[#2563EB] hover:text-[#0D1B5E]"
-                  >
-                    sales.it@shreegroup.io
-                  </Link>
+                  {siteConfig.emails.map((email) => (
+                    <a
+                      key={email}
+                      href={`mailto:${email}`}
+                      className="mt-1 block break-all font-medium text-[#2563EB] hover:text-[#0D1B5E]"
+                    >
+                      {email}
+                    </a>
+                  ))}
                 </div>
               </div>
 
@@ -160,7 +167,7 @@ export default function ContactHero() {
                     target="_blank"
                     className="mt-1 inline-block font-medium text-[#2563EB] hover:text-[#0D1B5E]"
                   >
-                    Kodoli, Satara, Maharashtra
+                    P 122, New MIDC, Kodoli, Satara
                   </Link>
                 </div>
               </div>
@@ -176,18 +183,18 @@ export default function ContactHero() {
                   </p>
 
                   <p className="mt-1 text-slate-600">
-                    Monday – Saturday
+                    {siteConfig.hours.days}
                     <br />
-                    10:00 AM – 7:00 PM
+                    {siteConfig.hours.time}
                   </p>
                 </div>
               </div>
             </div>
 
             <div className="mt-10 rounded-2xl bg-blue-50 p-6">
-              <h3 className="font-bold text-slate-900">
+              <h2 className="font-bold text-slate-900">
                 Free Consultation
-              </h3>
+              </h2>
 
               <p className="mt-2 text-sm leading-7 text-slate-600">
                 Let&apos;s discuss your project, understand your

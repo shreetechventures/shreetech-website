@@ -66,7 +66,7 @@ export default function WhyJoinUs() {
             WHY JOIN US
           </span>
 
-          <h2 className="mt-6 text-4xl font-black text-slate-900 lg:text-5xl">
+          <h2 className="mt-6 text-2xl sm:text-4xl font-black text-slate-900 lg:text-5xl">
 
             Grow With A Team That
             <span className="text-[#2563EB]"> Builds The Future</span>
@@ -145,7 +145,7 @@ export default function WhyJoinUs() {
 
             <div>
 
-              <h3 className="text-4xl font-black">
+              <h3 className="text-2xl sm:text-4xl font-black">
 
                 More Than A Job
 
